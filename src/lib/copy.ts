@@ -46,7 +46,7 @@ export type Activity = {
   quote?: { text: string; attribution?: string };
 };
 
-/** Homepage featured story — swap these fields when the next activity publishes. */
+/** Homepage banner. Set `featuredActivity` to `null` to hide it until the next event is ready. */
 export type FeaturedActivity = {
   /** Controls the label pulse — only "upcoming" draws attention. */
   status: "upcoming" | "latest";
@@ -85,7 +85,7 @@ export type Copy = {
   nav: { href: string; label: string }[];
   joinCta: string;
   exploreCta: string;
-  featuredActivity: FeaturedActivity;
+  featuredActivity: FeaturedActivity | null;
   kicker: string;
   title: string;
   sub: string;
@@ -267,27 +267,7 @@ const en: Copy = {
   ],
   joinCta: "Join the network",
   exploreCta: "Explore the 5 pillars",
-  featuredActivity: {
-    status: "upcoming",
-    label: "Upcoming event",
-    title: "West Africa webinar — YPS Fundamentals",
-    text: "Online webinar on Youth, Peace and Security fundamentals for the West Africa hub — UNSCR 2250 and 1325, youth mapping, myths versus realities, and the role of ECOWAS and the AU.",
-    meta: "20 November 2026 · 18:00–19:30 GMT · Online",
-    image: {
-      src: "/images/hero.webp",
-      alt: "Young adults from several regions sit around a wooden table in a sunlit hall, reviewing paper maps and notebooks.",
-    },
-    links: [
-      {
-        label: "Read the concept note",
-        href: "/documents/EU_YPS_West_Africa_Webinar_Concept_Note_20_Nov_2026.pdf",
-      },
-      {
-        label: "View the agenda",
-        href: "/documents/EU_YPS_West_Africa_Webinar_Agenda_20_Nov_2026.pdf",
-      },
-    ],
-  },
+  featuredActivity: null,
   kicker: "EU Youth, Peace and Security Network",
   title: "Youth at the forefront of peace and security across regions in the world",
   sub: "Empowering young people to build inclusive, peaceful and resilient societies in line with the United Nations Youth, Peace and Security Agenda.",
@@ -1277,27 +1257,7 @@ const ar: Copy = {
   ],
   joinCta: "انضم إلى الشبكة",
   exploreCta: "استكشف الركائز الخمس",
-  featuredActivity: {
-    status: "upcoming",
-    label: "فعالية قادمة",
-    title: "ندوة غرب أفريقيا — أساسيات أجندة الشباب والسلام والأمن",
-    text: "ندوة عبر الإنترنت حول أساسيات أجندة الشباب والسلام والأمن لمركز غرب أفريقيا — قرارات مجلس الأمن 2250 و1325، ورسم خريطة الفاعلين الشباب، والأساطير مقابل الواقع، ودور إيكواس والاتحاد الأفريقي.",
-    meta: "20 تشرين الثاني/نوفمبر 2026 · 18:00–19:30 بتوقيت غرينيتش · عبر الإنترنت",
-    image: {
-      src: "/images/hero.webp",
-      alt: "شباب من عدة أقاليم يجلسون حول طاولة خشبية في قاعة مضاءة بنور النهار، ويراجعون خرائط ورقية ودفاتر.",
-    },
-    links: [
-      {
-        label: "اقرأ المذكرة المفاهيمية",
-        href: "/documents/EU_YPS_West_Africa_Webinar_Concept_Note_20_Nov_2026.pdf",
-      },
-      {
-        label: "اطّلع على الأجندة",
-        href: "/documents/EU_YPS_West_Africa_Webinar_Agenda_20_Nov_2026.pdf",
-      },
-    ],
-  },
+  featuredActivity: null,
   kicker: "شبكة الاتحاد الأوروبي للشباب والسلام والأمن",
   title: "الشباب في طليعة السلام والأمن عبر أقاليم العالم",
   sub: "تمكين الشباب لبناء مجتمعات شاملة وسلمية ومرنة بما يتسق مع أجندة الأمم المتحدة للشباب والسلام والأمن.",

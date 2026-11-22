@@ -191,7 +191,7 @@ export function SitePage({ page }: { page: SitePageId }) {
       <main id="main-content">
         {page === "home" && (
           <>
-            <FeaturedActivityHero c={c} />
+            {c.featuredActivity ? <FeaturedActivityHero c={c} /> : null}
             <Hero c={c} lang={lang} plain={plain} />
             <RegionMarquee
               items={
@@ -640,6 +640,7 @@ function Header({
 
 function FeaturedActivityHero({ c }: { c: Copy }) {
   const featured = c.featuredActivity;
+  if (!featured) return null;
   const [primary, secondary] = featured.links;
 
   return (
