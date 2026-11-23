@@ -1343,7 +1343,11 @@ function Resources({
                   {item.fileHref ? (
                     <DownloadButton
                       href={item.fileHref}
-                      label={c.downloadFile}
+                      label={
+                        item.fileHref.toLowerCase().endsWith(".pptx")
+                          ? c.downloadPresentation
+                          : c.downloadFile
+                      }
                       busyLabel={c.downloading}
                       doneLabel={c.downloaded}
                       srTitle={item.title}

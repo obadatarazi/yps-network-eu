@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Schuman Forum on Security and Defence — Youth Track · Preliminary Consultations</title>
+  <style>
+    @page {
+      size: A4;
+      margin: 18mm 16mm 20mm 16mm;
+    }
+
+    :root {
+      --ink: #1a1a1a;
+      --muted: #3e4c60;
+      --line: #c5cdd6;
+      --navy: #003366;
+      --navy-deep: #00264d;
+      --accent: #0099cc;
+      --gold: #f4b400;
+      --paper: #f8f9fa;
+      --surface: #ffffff;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--surface);
+      font-family: "Source Sans 3", "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 10.5pt;
+      line-height: 1.55;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    .cover {
+      min-height: 250mm;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 8mm 4mm 6mm;
+      background:
+        radial-gradient(ellipse 70% 55% at 88% 8%, rgba(0, 153, 204, 0.18), transparent 60%),
+        radial-gradient(ellipse 55% 45% at 8% 92%, rgba(0, 51, 102, 0.12), transparent 65%),
+        linear-gradient(165deg, #f8f9fa 0%, #ffffff 45%, #eef5fa 100%);
+      page-break-after: always;
+    }
+
+    .brand-row {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .brand-row img {
+      width: 56px;
+      height: 56px;
+      object-fit: contain;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .brand-text strong {
+      font-size: 11pt;
+      color: var(--navy);
+      letter-spacing: 0.02em;
+    }
+
+    .brand-text span {
+      font-size: 9pt;
+      color: var(--muted);
+    }
+
+    .cover-mark {
+      margin-top: 28mm;
+      display: inline-block;
+      padding: 6px 14px;
+      border: 1.5px solid color-mix(in srgb, var(--accent) 55%, white);
+      color: var(--navy);
+      font-size: 9pt;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      background: rgba(255, 255, 255, 0.7);
+    }
+
+    .cover h1 {
+      margin: 14px 0 10px;
+      max-width: 150mm;
+      font-family: Georgia, "Times New Roman", serif;
+      font-weight: 700;
+      font-size: 28pt;
+      line-height: 1.15;
+      color: var(--navy-deep);
+      letter-spacing: -0.02em;
+    }
+
+    .cover .lede {
+      max-width: 145mm;
+      font-size: 13pt;
+      color: var(--muted);
+      margin: 0 0 22px;
+    }
+
+    .meta-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px 18px;
+      max-width: 145mm;
+      margin-top: 8px;
+    }
+
+    .meta-item {
+      border-top: 2px solid var(--navy);
+      padding-top: 8px;
+    }
+
+    .meta-item .label {
+      display: block;
+      font-size: 8pt;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 3px;
+    }
+
+    .meta-item .value {
+      font-size: 11pt;
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    .cover-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: end;
+      gap: 16px;
+      border-top: 1px solid var(--line);
+      padding-top: 12px;
+      margin-top: 24mm;
+    }
+
+    .cover-footer p {
+      margin: 0;
+      font-size: 9pt;
+      color: var(--muted);
+      max-width: 110mm;
+    }
+
+    .cover-bar {
+      width: 42mm;
+      height: 5px;
+      background: linear-gradient(90deg, var(--navy), var(--accent), var(--gold));
+      border-radius: 999px;
+    }
+
+    h2 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 16pt;
+      color: var(--navy);
+      margin: 0 0 8px;
+      padding-bottom: 6px;
+      border-bottom: 2px solid color-mix(in srgb, var(--accent) 40%, var(--line));
+      page-break-after: avoid;
+    }
+
+    h3 {
+      font-size: 11.5pt;
+      color: var(--navy-deep);
+      margin: 14px 0 6px;
+      page-break-after: avoid;
+    }
+
+    p { margin: 0 0 8px; }
+
+    .region {
+      page-break-inside: avoid;
+      margin: 0 0 16px;
+      padding: 12px 14px 10px;
+      border: 1px solid var(--line);
+      border-left: 4px solid var(--navy);
+      background: linear-gradient(180deg, #ffffff 0%, #f7fafc 100%);
+      border-radius: 0 8px 8px 0;
+    }
+
+    .region.europe { border-left-color: #003366; }
+    .region.asia { border-left-color: #0099cc; }
+    .region.lac { border-left-color: #0d5c38; }
+    .region.africa { border-left-color: #f4b400; }
+
+    .region-label {
+      display: inline-block;
+      font-size: 8pt;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 4px;
+    }
+
+    ul {
+      margin: 4px 0 10px;
+      padding-left: 18px;
+    }
+
+    li {
+      margin-bottom: 4px;
+    }
+
+    li strong {
+      color: var(--navy-deep);
+    }
+
+    .question {
+      margin-top: 12px;
+      padding: 8px 10px;
+      background: color-mix(in srgb, var(--navy) 5%, white);
+      border-radius: 6px;
+      page-break-inside: avoid;
+    }
+
+    .question .q {
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 4px;
+      font-size: 10.5pt;
+    }
+
+    .priority-box {
+      margin: 10px 0 0;
+      padding: 10px 12px;
+      background: var(--navy);
+      color: #f8f9fa;
+      border-radius: 8px;
+      page-break-inside: avoid;
+    }
+
+    .priority-box h3 {
+      color: #ffffff;
+      margin: 0 0 6px;
+      border: 0;
+      font-size: 11pt;
+    }
+
+    .priority-box ol {
+      margin: 0;
+      padding-left: 18px;
+    }
+
+    .priority-box li { margin-bottom: 5px; }
+
+    .country {
+      margin: 8px 0;
+      padding-left: 10px;
+      border-left: 2px solid var(--line);
+    }
+
+    .country .name {
+      font-weight: 700;
+      color: var(--navy);
+    }
+
+    .closing {
+      margin-top: 14px;
+      padding: 12px 14px;
+      border: 1.5px solid var(--accent);
+      border-radius: 8px;
+      background: color-mix(in srgb, var(--accent) 8%, white);
+      page-break-inside: avoid;
+    }
+
+    .doc-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 14px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--line);
+      font-size: 8.5pt;
+      color: var(--muted);
+    }
+
+    .doc-header strong { color: var(--navy); }
+
+    .toc {
+      margin: 8px 0 18px;
+      padding: 12px 14px;
+      background: var(--paper);
+      border-radius: 8px;
+      border: 1px solid var(--line);
+    }
+
+    .toc h2 {
+      border: 0;
+      padding: 0;
+      margin: 0 0 8px;
+      font-size: 13pt;
+    }
+
+    .toc ol {
+      margin: 0;
+      padding-left: 18px;
+    }
+
+    .toc li { margin-bottom: 3px; }
+
+    .toc a {
+      color: var(--navy);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .footer-note {
+      margin-top: 18px;
+      font-size: 9pt;
+      color: var(--muted);
+      border-top: 1px solid var(--line);
+      padding-top: 10px;
+    }
+  </style>
+</head>
+<body>
+  <section class="cover">
+    <div>
+      <div class="brand-row">
+        <img src="../../public/logo.png" alt="EU YPS Network" />
+        <div class="brand-text">
+          <strong>European Youth, Peace and Security Network</strong>
+          <span>EU YPS Network · Youth track consultations</span>
+        </div>
+      </div>
+
+      <div class="cover-mark">Summary document</div>
+      <h1>Schuman Forum on Security and Defence — Youth Track</h1>
+      <p class="lede">
+        Preliminary consultations — Round 1. Youth perspectives from Europe, Asia &amp; the Middle East,
+        Latin America &amp; the Caribbean, and Africa on peace, security, defence and meaningful participation.
+      </p>
+
+      <div class="meta-grid">
+        <div class="meta-item">
+          <span class="label">Dates</span>
+          <span class="value">17–18 October 2026</span>
+        </div>
+        <div class="meta-item">
+          <span class="label">Format</span>
+          <span class="value">Online regional consultations</span>
+        </div>
+        <div class="meta-item">
+          <span class="label">Purpose</span>
+          <span class="value">Inform Schuman Forum 2026 youth track</span>
+        </div>
+        <div class="meta-item">
+          <span class="label">Prepared by</span>
+          <span class="value">EU YPS Network</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="cover-footer">
+      <p>
+        This summary consolidates regional youth inputs for the Schuman Forum on Security and Defence.
+        It is intended for organisers, partners and members preparing follow-up advocacy and dialogue.
+      </p>
+      <div class="cover-bar" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <div class="doc-header">
+    <strong>EU YPS Network</strong>
+    <span>Schuman Forum Youth Track · Preliminary Consultations · Round 1</span>
+  </div>
+
+  <nav class="toc" aria-label="Contents">
+    <h2>Contents</h2>
+    <ol>
+      <li><a href="#europe">Europe</a></li>
+      <li><a href="#asia">Asia &amp; the Middle East</a></li>
+      <li><a href="#lac">Latin America and the Caribbean</a></li>
+      <li><a href="#africa">Africa</a></li>
+    </ol>
+  </nav>
+
+  <section class="region europe" id="europe">
+    <span class="region-label">Region 1</span>
+    <h2>Europe</h2>
+
+    <div class="question">
+      <p class="q">1. What are the main security issues and concerns in the region?</p>
+      <h3>Data privacy, AI, and surveillance</h3>
+      <ul>
+        <li><strong>Ethical AI &amp; data privacy:</strong> Growing concern over how personal data (bank accounts, social media, health records) is collected and whether it is adequately regulated to prevent misuse.</li>
+        <li><strong>Surveillance &amp; harassment:</strong> Fear of government or corporate surveillance, bank account restrictions, and severe online safety issues — particularly AI-enabled online harassment targeting women.</li>
+        <li><strong>Intimidation at student demonstrations:</strong> Reports of student online spaces being monitored or impersonated by police/authorities to gather personal details (names, family information), mirroring tactics seen in authoritarian regimes.</li>
+      </ul>
+      <h3>Youth disengagement &amp; stigmatisation</h3>
+      <ul>
+        <li><strong>Lack of participation channels:</strong> Formal civic engagement channels feel overly complicated, inaccessible, or non-inclusive to young people.</li>
+        <li><strong>Political stigmatisation:</strong> Young people and protesters feel categorised unfairly (e.g. as “disruptive, radical left-wing militants”) rather than recognised as citizens exercising their rights.</li>
+        <li><strong>Allegations of heavy-handed police responses:</strong> Concern over what young people describe as disproportionate police reactions to peaceful youth protests (e.g. deployment of riot gear, water cannons, and physical force against minors and students).</li>
+      </ul>
+      <h3>Socio-economic insecurity &amp; cost of living</h3>
+      <ul>
+        <li><strong>Housing &amp; salary disconnect:</strong> Severe pressure from high rent costs relative to minimum wages (e.g. rent taking up €800 out of a €1,200 salary in Portugal).</li>
+        <li><strong>Intergenerational gap:</strong> Disconnect between older decision-makers and youth regarding economic realities; government responses urging “higher productivity” rather than addressing structural affordability issues.</li>
+      </ul>
+    </div>
+
+    <div class="question">
+      <p class="q">2. What kinds of partnerships, civil society collaborations, or local initiatives make young people feel more protected and involved?</p>
+      <h3>Grassroots &amp; community initiatives</h3>
+      <ul>
+        <li><strong>Direct community action:</strong> Personal-capacity charity work and local volunteering (e.g. renovating/painting housing for elderly people or persons with disabilities) foster meaningful youth connection.</li>
+        <li><strong>Targeted funding:</strong> Funds dedicated to supporting social innovation and ethical AI projects led by youth.</li>
+      </ul>
+      <h3>Systemic shifts needed</h3>
+      <ul>
+        <li><strong>From tokenism to genuine collaboration:</strong> Moving away from treating youth participation as a checkbox exercise to meaningfully including young people in decision-making.</li>
+        <li><strong>Changing institutional culture:</strong> Transitioning from treating youth as a “problem to be managed” or a “youth bulge” threat to treating them as proactive partners.</li>
+      </ul>
+    </div>
+
+    <div class="question">
+      <p class="q">3. How are cyber threats, disinformation, and foreign interference affecting young people’s trust in governance?</p>
+      <ul>
+        <li><strong>Erosion of privacy rights:</strong> Unease regarding the monitoring of online interactions and potential commercial/governmental misuse of sensitive data (e.g. insurance bias or financial lockouts).</li>
+        <li><strong>Slower regulatory speed:</strong> Frustration that legal frameworks and privacy protections advance too slowly compared to the rapid deployment of disruptive AI tools.</li>
+        <li><strong>Polarisation &amp; disillusionment:</strong> Increasing alienation caused by polarised political discourse where basic youth demands are dismissed or politicised.</li>
+      </ul>
+    </div>
+
+    <div class="priority-box">
+      <h3>4. Three concrete priorities for the Schuman Forum 2026</h3>
+      <ol>
+        <li><strong>Risk tolerance &amp; investment in youth-led ideas</strong> — Create flexible, less bureaucratic funding frameworks that allow young people (even those without significant experience) to innovate, lead projects, and take constructive risks.</li>
+        <li><strong>Protect civic space and youth participation</strong> — Ensure that young people can engage safely in peaceful civic action, dialogue, and public decision-making without intimidation or unnecessary restrictions.</li>
+        <li><strong>Genuine trust &amp; mental health protections</strong> — Transition from viewing youth as a risk factor to granting them genuine trust and authority; prioritise mental health support, emotional well-being, and financial security to alleviate widespread burnout.</li>
+      </ol>
+    </div>
+
+    <div class="question">
+      <p class="q">5. How can the EU rebuild trust with young people (especially in the context of EU enlargement, security, and defence)?</p>
+      <ul>
+        <li><strong>Direct support for youth-led organisations:</strong> Shift funding criteria away from heavily favouring legacy/established organisations that can lack youth leadership, ensuring actual youth-run teams can access resources.</li>
+        <li><strong>Allow room for growth:</strong> Provide safe spaces for young actors to learn and lead without the fear of immediate or risk-averse systemic rejection.</li>
+        <li><strong>Prioritise mental and financial well-being:</strong> Recognise that true security for young citizens encompasses financial stability, safe spaces, and mental health — not just physical security.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="region asia" id="asia">
+    <span class="region-label">Region 2</span>
+    <h2>Asia &amp; the Middle East</h2>
+    <p>
+      Young participants from across Asia and the Middle East highlighted the interconnected impacts of armed conflict,
+      civic restrictions, displacement, economic insecurity, and barriers to participation.
+    </p>
+
+    <div class="country"><span class="name">Syria.</span> Youth representatives discussed violations including the abduction of children and recruitment into armed groups which continue to undermine safety and participation.</div>
+    <div class="country"><span class="name">Afghanistan.</span> Young women representatives talked about the ban on girls’ education and restrictions on public participation which threaten human security.</div>
+    <div class="country"><span class="name">Pakistan.</span> A young member shared concerns on rising youth unemployment and insecurity, with calls for stronger partnerships to create opportunities and protect civic space.</div>
+    <div class="country"><span class="name">Lebanon.</span> Discussions focused on the impact of displacement, damaged infrastructure, and loss of schools and health services which left many without safe spaces.</div>
+    <div class="country"><span class="name">India.</span> Issues and concerns on police violence against student protesters were raised, including the use of pellet guns and excessive force during demonstrations.</div>
+    <div class="country"><span class="name">Iran.</span> Focus was on violent crackdowns on protests, arrests, and executions of young activists, and limited opportunities for constructive engagement by young people.</div>
+    <div class="country"><span class="name">Palestine.</span> Young people described daily insecurity under occupation and restrictions on movement, as well as widespread unemployment.</div>
+    <div class="country"><span class="name">Jordan.</span> Participants raised issues of gender-based violence and unemployment, and talked about the need for inclusive partnerships that address everyday safety.</div>
+
+    <div class="closing">
+      This consultation provides important insights for the Schuman Forum: youth across Asia and the Middle East are not only
+      affected by insecurity but are also agents of peacebuilding.
+    </div>
+  </section>
+
+  <section class="region lac" id="lac">
+    <span class="region-label">Region 3</span>
+    <h2>Latin America and the Caribbean</h2>
+    <p>
+      The regional youth consultations for the Schuman Forum 2026 brought together young activists from Latin America and the Caribbean
+      to identify shared concerns and priorities regarding peace, security, democracy and inclusive governance.
+    </p>
+    <p>
+      A strong consensus emerged on the need to move from youth consultation to meaningful youth influence, ensuring that young people
+      are involved in the design, implementation and evaluation of policies and programmes. Participants called for accessible and
+      sustainable financing, long-term partnerships, safe participation mechanisms and greater support for locally led initiatives —
+      particularly those involving persons belonging to Indigenous, Afro-descendant, rural and other underrepresented communities.
+      The consultation also emphasised that EU–LAC cooperation should be based on shared decision-making, mutual accountability and
+      locally identified priorities.
+    </p>
+    <p>
+      One notable contribution stressed that insecurity is closely connected to economic vulnerability, lack of opportunities, violence
+      and restrictions on civic participation. The intervention called for cooperation that creates safe spaces for young people to
+      participate in public life and recognises them as partners in peacebuilding rather than merely beneficiaries.
+    </p>
+    <p>
+      Another contribution from a young Indigenous leader highlighted the importance of Indigenous governance, collective care and
+      locally driven conflict prevention. The contribution advocated for meaningful dialogue between governments, international
+      organisations and underrepresented communities, ensuring that Indigenous knowledge and youth recommendations translate into
+      concrete policies. It further stressed the need to address structural drivers of violence, including inequality and limited access
+      to opportunities, while recognising Indigenous peoples and young people as active partners in building sustainable peace and security.
+    </p>
+    <div class="closing">
+      Overall message: young people in Latin America and the Caribbean should not only be protected from insecurity, but recognised,
+      resourced and empowered as actors shaping peace, security and democratic governance.
+    </div>
+  </section>
+
+  <section class="region africa" id="africa">
+    <span class="region-label">Region 4</span>
+    <h2>Africa</h2>
+    <p>
+      The Schuman Security and Defence Forum Youth Consultation brought together youth perspectives on the major peace, security and
+      defence challenges affecting young people in Africa, with particular emphasis on youth inclusion, human security and Africa–Europe cooperation.
+    </p>
+    <p>
+      The consultation highlighted two major concerns: growing insecurity and the limited meaningful participation of young people in
+      peace and security decision-making. Participants’ concerns reflected the need to address both traditional and emerging security
+      threats, including political violence, unemployment, violent extremism, digital insecurity, misinformation and disinformation,
+      hate speech, climate-related insecurity, displacement and community violence. These challenges were recognised as interconnected,
+      with economic vulnerability and social exclusion increasing young people’s exposure to manipulation, exploitation and conflict.
+    </p>
+    <p>
+      Another key issue raised was that young people are often directly affected by insecurity but remain underrepresented in decisions
+      concerning peace, security and defence. The consultation emphasised the importance of moving beyond symbolic youth participation
+      towards genuine involvement in policy development, conflict prevention and peacebuilding, while ensuring the inclusion of young
+      women, rural youth and young people from conflict-affected communities.
+    </p>
+    <p>
+      Participants’ expectations centred on stronger and sustained partnerships between African and European institutions, practical
+      support for youth-led peacebuilding initiatives, investment in digital literacy and cybersecurity, and greater attention to
+      employment, education, psychosocial well-being and climate resilience.
+    </p>
+    <div class="priority-box">
+      <h3>Central recommendation</h3>
+      <p style="margin:0">
+        Establish or strengthen a practical Africa–EU Youth Peace and Security Partnership that could support youth training in conflict
+        prevention, mediation, early warning, digital peacebuilding, community resilience, research and policy dialogue. Overall, the
+        consultation called for a shift from doing things “for young people” to working “with young people”, recognising them as active
+        partners in building sustainable peace, security and stability across Africa.
+      </p>
+    </div>
+  </section>
+
+  <p class="footer-note">
+    European Youth, Peace and Security Network (EU YPS Network) · Contact: euypsnet@gmail.com ·
+    For an accessible format of this document, please write to the network.
+  </p>
+</body>
+</html>

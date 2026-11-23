@@ -145,6 +145,7 @@ export type Copy = {
   emptyResources: string;
   download: string;
   downloadFile: string;
+  downloadPresentation: string;
   printPdf: string;
   downloading: string;
   downloaded: string;
@@ -562,7 +563,7 @@ const en: Copy = {
       when: "20 November 2026 · 18:00–19:30 GMT",
       where: "Online · West Africa hub · English with translation",
       summary:
-        "General Theme 1 webinar on Youth, Peace and Security fundamentals for the West Africa hub — covering UNSCR 2250 and 1325 and the five YPS pillars, youth actor mapping, myths and realities about youth as perpetrators versus peacebuilders, and the role of ECOWAS and the AU in promoting youth participation.",
+        "General Theme 1 webinar on Youth, Peace and Security fundamentals for the West Africa hub — covering UNSCR 2250 and 1325 and the five YPS pillars, youth actor mapping, myths and realities about youth as perpetrators versus peacebuilders, and the role of ECOWAS and the AU in promoting youth participation. Speaker slides in French: Wakiyatou Kobre on myths and realities, and Aissata Diallo Dieng on ECOWAS and the African Union.",
       hubId: "west-africa",
       hubs: ["west-africa"],
       themes: ["participation", "security"],
@@ -579,6 +580,14 @@ const en: Copy = {
         {
           label: "Agenda (PDF)",
           href: "/documents/EU_YPS_West_Africa_Webinar_Agenda_20_Nov_2026.pdf",
+        },
+        {
+          label: "Myths & realities slides (PowerPoint)",
+          href: "/documents/EU_YPS_West_Africa_Webinar_Myths_and_Realities_20_Nov_2026.pptx",
+        },
+        {
+          label: "ECOWAS & AU slides (PowerPoint)",
+          href: "/documents/EU_YPS_West_Africa_Webinar_ECOWAS_AU_Youth_Participation_20_Nov_2026.pptx",
         },
       ],
     },
@@ -651,6 +660,7 @@ const en: Copy = {
   emptyResources: "Nothing in this group yet.",
   download: "Download text",
   downloadFile: "Download PDF",
+  downloadPresentation: "Download presentation",
   printPdf: "Print or save as PDF",
   downloading: "Downloading…",
   downloaded: "Downloaded",
@@ -1093,6 +1103,24 @@ const en: Copy = {
         "Programme agenda for the West Africa hub webinar on Youth, Peace and Security fundamentals (20 November 2026).",
       body: "Timed agenda for the EU YPS Network West Africa webinar “General Theme 1: Youth, Peace and Security Fundamentals” (20 November 2026, 18:00–19:30 GMT, online).\n\nIncludes opening by Patricia Z. Gaye and Rok Koželj, presentations on UNSCR 2250/1325 and the five YPS pillars, youth mapping in West Africa, myths and realities about youth as perpetrators versus peacebuilders, the role of ECOWAS and the AU, Q&A, and closing remarks.\n\nDownload the PDF for the full schedule.\n\nContact euypsnet@gmail.com if you need an accessible format.",
       fileHref: "/documents/EU_YPS_West_Africa_Webinar_Agenda_20_Nov_2026.pdf",
+    },
+    {
+      id: "west-africa-webinar-myths-realities",
+      kind: "brief",
+      title: "20 November webinar — Myths and realities about youth",
+      summary:
+        "Presentation by Wakiyatou Kobre (Burkina Faso) on myths and realities about young people as perpetrators of violence and as peacebuilders (20 November 2026).",
+      body: "Slide deck presented by Wakiyatou Kobre, representative of Burkina Faso, at the EU YPS Network West Africa webinar on Youth, Peace and Security fundamentals (20 November 2026).\n\nTitle: Myths and realities about young people — between perpetrators of violence and peacebuilders.\n\nCovers two common myths (youth as natural actors of violence, and youth as too immature to contribute to peace), a balanced reading of risk and of youth-led solutions, and a call to give young people a real voice, trust, and the means to build peace.\n\nThe slides are in French. Download the PowerPoint for the full presentation.\n\nContact euypsnet@gmail.com if you need an accessible format.",
+      fileHref: "/documents/EU_YPS_West_Africa_Webinar_Myths_and_Realities_20_Nov_2026.pptx",
+    },
+    {
+      id: "west-africa-webinar-ecowas-au",
+      kind: "brief",
+      title: "20 November webinar — ECOWAS, the AU and youth participation",
+      summary:
+        "Presentation by Aissata Diallo Dieng on the role of ECOWAS and the African Union in promoting youth participation (20 November 2026).",
+      body: "Slide deck presented by Aissata Diallo Dieng at the EU YPS Network West Africa webinar (20 November 2026): the role of ECOWAS and the African Union in promoting youth participation.\n\nCovers the African Youth Charter and Agenda 2063, ECOWAS youth policy and electoral observation, how the EU Youth, Peace and Security agenda connects through funding, normative alignment and technical cooperation, and national action plans, early warning and youth peace networks.\n\nThe slides are in French. Download the PowerPoint for the full presentation.\n\nContact euypsnet@gmail.com if you need an accessible format.",
+      fileHref: "/documents/EU_YPS_West_Africa_Webinar_ECOWAS_AU_Youth_Participation_20_Nov_2026.pptx",
     },
     {
       id: "esa-webinar-concept-note",
@@ -1551,7 +1579,7 @@ const ar: Copy = {
       when: "20 تشرين الثاني/نوفمبر 2026 · 18:00–19:30 بتوقيت غرينيتش",
       where: "عبر الإنترنت · مركز غرب أفريقيا · الإنجليزية مع ترجمة",
       summary:
-        "ندوة الموضوع العام 1 حول أساسيات أجندة الشباب والسلام والأمن لمركز غرب أفريقيا — تغطي قراري مجلس الأمن 2250 و1325 والركائز الخمس، ورسم خريطة الفاعلين الشباب، والأساطير والحقائق حول الشباب كمرتكبين مقابل بناة سلام، ودور إيكواس والاتحاد الأفريقي في تعزيز مشاركة الشباب.",
+        "ندوة الموضوع العام 1 حول أساسيات أجندة الشباب والسلام والأمن لمركز غرب أفريقيا — تغطي قراري مجلس الأمن 2250 و1325 والركائز الخمس، ورسم خريطة الفاعلين الشباب، والأساطير والحقائق حول الشباب كمرتكبين مقابل بناة سلام، ودور إيكواس والاتحاد الأفريقي في تعزيز مشاركة الشباب. الشرائح بالفرنسية: واكياتو كوبري حول الأساطير والحقائق، وعيساتا ديالو ديينغ حول إيكواس والاتحاد الأفريقي.",
       hubId: "west-africa",
       hubs: ["west-africa"],
       themes: ["participation", "security"],
@@ -1568,6 +1596,14 @@ const ar: Copy = {
         {
           label: "الأجندة (PDF)",
           href: "/documents/EU_YPS_West_Africa_Webinar_Agenda_20_Nov_2026.pdf",
+        },
+        {
+          label: "شرائح الأساطير والحقائق (PowerPoint)",
+          href: "/documents/EU_YPS_West_Africa_Webinar_Myths_and_Realities_20_Nov_2026.pptx",
+        },
+        {
+          label: "شرائح إيكواس والاتحاد الأفريقي (PowerPoint)",
+          href: "/documents/EU_YPS_West_Africa_Webinar_ECOWAS_AU_Youth_Participation_20_Nov_2026.pptx",
         },
       ],
     },
@@ -1636,6 +1672,7 @@ const ar: Copy = {
   emptyResources: "لا شيء في هذه المجموعة بعد.",
   download: "تنزيل نص",
   downloadFile: "تنزيل PDF",
+  downloadPresentation: "تنزيل العرض",
   printPdf: "طباعة أو حفظ كملف PDF",
   downloading: "جارٍ التنزيل…",
   downloaded: "تم التنزيل",
@@ -2079,6 +2116,24 @@ const ar: Copy = {
         "أجندة برنامج ندوة مركز غرب أفريقيا حول أساسيات أجندة الشباب والسلام والأمن (20 تشرين الثاني/نوفمبر 2026).",
       body: "أجندة موقوتة لندوة شبكة الاتحاد الأوروبي للشباب والسلام والأمن في غرب أفريقيا «الموضوع العام 1: أساسيات أجندة الشباب والسلام والأمن» (20 تشرين الثاني/نوفمبر 2026، 18:00–19:30 بتوقيت غرينيتش، عبر الإنترنت).\n\nتشمل افتتاح باتريشيا ز. غاي وروك كوژلي، وعروضًا حول قراري مجلس الأمن 2250/1325 والركائز الخمس، ورسم خريطة الشباب في غرب أفريقيا، والأساطير والحقائق حول الشباب كمرتكبين مقابل بناة سلام، ودور إيكواس والاتحاد الأفريقي، وجلسة أسئلة، وختام.\n\nنزّلوا ملف PDF للجدول الكامل.\n\nراسلوا euypsnet@gmail.com إن احتجتم صيغة ميسّرة.",
       fileHref: "/documents/EU_YPS_West_Africa_Webinar_Agenda_20_Nov_2026.pdf",
+    },
+    {
+      id: "west-africa-webinar-myths-realities",
+      kind: "brief",
+      title: "ندوة 20 تشرين الثاني/نوفمبر — الأساطير والحقائق حول الشباب",
+      summary:
+        "عرض واكياتو كوبري (بوركينا فاسو) حول الأساطير والحقائق عن الشباب كمرتكبين للعنف وكبناة سلام (20 تشرين الثاني/نوفمبر 2026).",
+      body: "شرائح قدّمتها واكياتو كوبري، ممثلة بوركينا فاسو، في ندوة شبكة الاتحاد الأوروبي للشباب والسلام والأمن في غرب أفريقيا حول أساسيات أجندة الشباب والسلام والأمن (20 تشرين الثاني/نوفمبر 2026).\n\nالعنوان: الأساطير والحقائق حول الشباب — بين مرتكبي العنف وبناة السلام.\n\nيغطي أسطورتين شائعتين (الشباب فاعلون طبيعيون للعنف، والشباب غير ناضجين بما يكفي للمساهمة في السلام)، وقراءة متوازنة للمخاطر وللحلول التي يقودها الشباب، ودعوة لمنح الشباب صوتًا حقيقيًا وثقة ووسائل لبناء السلام.\n\nالشرائح بالفرنسية. نزّلوا ملف PowerPoint للعرض الكامل.\n\nراسلوا euypsnet@gmail.com إن احتجتم صيغة ميسّرة.",
+      fileHref: "/documents/EU_YPS_West_Africa_Webinar_Myths_and_Realities_20_Nov_2026.pptx",
+    },
+    {
+      id: "west-africa-webinar-ecowas-au",
+      kind: "brief",
+      title: "ندوة 20 تشرين الثاني/نوفمبر — إيكواس والاتحاد الأفريقي ومشاركة الشباب",
+      summary:
+        "عرض عيساتا ديالو ديينغ حول دور إيكواس والاتحاد الأفريقي في تعزيز مشاركة الشباب (20 تشرين الثاني/نوفمبر 2026).",
+      body: "شرائح قدّمتها عيساتا ديالو ديينغ في ندوة شبكة الاتحاد الأوروبي للشباب والسلام والأمن في غرب أفريقيا (20 تشرين الثاني/نوفمبر 2026): دور إيكواس والاتحاد الأفريقي في تعزيز مشاركة الشباب.\n\nتغطي الميثاق الأفريقي للشباب وأجندة 2063، وسياسة الشباب في إيكواس ومراقبة الانتخابات، وكيف تتصل أجندة الشباب والسلام والأمن للاتحاد الأوروبي عبر التمويل والمواءمة المعيارية والتعاون التقني، وخطط العمل الوطنية والإنذار المبكر وشبكات سلام الشباب.\n\nالشرائح بالفرنسية. نزّلوا ملف PowerPoint للعرض الكامل.\n\nراسلوا euypsnet@gmail.com إن احتجتم صيغة ميسّرة.",
+      fileHref: "/documents/EU_YPS_West_Africa_Webinar_ECOWAS_AU_Youth_Participation_20_Nov_2026.pptx",
     },
     {
       id: "esa-webinar-concept-note",
