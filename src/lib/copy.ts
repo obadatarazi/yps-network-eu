@@ -337,6 +337,37 @@ const en: Copy = {
   },
   activities: [
     {
+      id: "eu-yps-second-conference-2025",
+      title: "Second EU Youth, Peace and Security Conference — the cradle of the network",
+      dateISO: "2025-11-10",
+      when: "10–14 November 2025 · Brussels",
+      where: "Brussels, Belgium · Organised by the EU YPS Coalition · First YPS Week",
+      summary:
+        "The Second EU Youth, Peace and Security Conference and the first YPS Week, co-chaired by the EEAS, Search for Common Ground and the Finnish YPS Network. Over 200 participants, including young peacebuilders from more than 85 countries, took part in more than 50 sessions. The week produced the Joint Declaration on Youth, Peace and Security, 65 articles written by young peacebuilders, and laid the foundation for the EU YPS Network as a continuation of this work.",
+      hubId: "europe",
+      hubs: ["europe", "west-africa", "esa", "lac", "asia-me"],
+      themes: ["participation", "security"],
+      format: "conference",
+      quote: {
+        text: "Together, we can turn good intentions into real actions and commitment into lasting change.",
+        attribution: "Benedikta von Seherr-Thoss, EEAS · Second EU YPS Conference",
+      },
+      documents: [
+        {
+          label: "Full conference report (PDF)",
+          href: "/documents/EU_YPS_2nd_Conference_Report_10_14_Nov_2025.pdf",
+        },
+        {
+          label: "Joint Declaration (PDF)",
+          href: "/documents/EU_YPS_2nd_Conference_Joint_Declaration_14_Nov_2025.pdf",
+        },
+        {
+          label: "Policy report (PDF)",
+          href: "/documents/EU_YPS_2nd_Conference_Policy_Report_Nov_2025.pdf",
+        },
+      ],
+    },
+    {
       id: "organised-crime-webinar-2026",
       title: "The role of youth in preventing organised crime",
       dateISO: "2026-05-21",
@@ -997,6 +1028,33 @@ const en: Copy = {
   ],
   resources: [
     {
+      id: "eu-yps-second-conference-report",
+      kind: "brief",
+      title: "Second EU YPS Conference — Full report",
+      summary:
+        "Full report of the Second EU Youth, Peace and Security Conference and first YPS Week (Brussels, 10–14 November 2025).",
+      body: "The full report of the Second EU Youth, Peace and Security Conference and the first YPS Week, held in Brussels from 10 to 14 November 2025 and organised by the EU YPS Coalition (co-chaired by the EEAS, Search for Common Ground and the Finnish YPS Network).\n\nCovers the executive summary, the Joint Declaration, and session summaries across the week: over 50 sessions, with 200+ participants from more than 85 countries.\n\nDownload the PDF for the full report.\n\nContact euypsnet@gmail.com if you need an accessible format.",
+      fileHref: "/documents/EU_YPS_2nd_Conference_Report_10_14_Nov_2025.pdf",
+    },
+    {
+      id: "eu-yps-second-conference-joint-declaration",
+      kind: "brief",
+      title: "Second EU YPS Conference — Joint Declaration",
+      summary:
+        "The Joint Declaration on Youth, Peace and Security, written by young peacebuilders in Brussels on 14 November 2025.",
+      body: "The Joint Declaration on Youth, Peace and Security, the outcome document of the Second European Union Conference on Youth, Peace and Security.\n\nWritten in Brussels on 14 November 2025 by the young peacebuilders who took part. It contains 65 articles on international law and protection, youth participation in conflict resolution, institutionalising YPS, funding, digital safety, education, Women, Peace and Security, and climate.\n\nDownload the PDF for the full declaration.\n\nContact euypsnet@gmail.com if you need an accessible format.",
+      fileHref: "/documents/EU_YPS_2nd_Conference_Joint_Declaration_14_Nov_2025.pdf",
+    },
+    {
+      id: "eu-yps-second-conference-policy-report",
+      kind: "brief",
+      title: "Second EU YPS Conference — Policy report",
+      summary:
+        "A policy-focused reading of the Second EU YPS Conference report, organised into eight themes with actionable recommendations.",
+      body: "A shorter policy report based on the full Second EU YPS Conference report. It distils the week into eight themes: governance and political participation, climate justice, global inequity and responsibility, economic (in)equality, peacebuilding and conflict prevention, protection and human rights, education, and digitalisation.\n\nEach theme gathers the main takeaways, action-oriented recommendations, and localisation examples from the sessions, with annexes listing further reading.\n\nDownload the PDF for the full report.\n\nContact euypsnet@gmail.com if you need an accessible format.",
+      fileHref: "/documents/EU_YPS_2nd_Conference_Policy_Report_Nov_2025.pdf",
+    },
+    {
       id: "organised-crime-webinar-programme",
       kind: "brief",
       title: "21 May webinar — Programme",
@@ -1352,6 +1410,37 @@ const ar: Copy = {
     participation: "مشاركة الشباب",
   },
   activities: [
+    {
+      id: "eu-yps-second-conference-2025",
+      title: "المؤتمر الثاني للاتحاد الأوروبي حول الشباب والسلام والأمن — مهد الشبكة",
+      dateISO: "2025-11-10",
+      when: "10–14 تشرين الثاني/نوفمبر 2025 · بروكسل",
+      where: "بروكسل، بلجيكا · نظّمه تحالف الاتحاد الأوروبي للشباب والسلام والأمن · أول أسبوع للشباب والسلام والأمن",
+      summary:
+        "المؤتمر الثاني للاتحاد الأوروبي حول الشباب والسلام والأمن وأول أسبوع للشباب والسلام والأمن، بقيادة مشتركة من جهاز العمل الخارجي الأوروبي وSearch for Common Ground والشبكة الفنلندية للشباب والسلام والأمن. شارك فيه أكثر من 200 شخص، من بينهم بناة سلام شباب من أكثر من 85 دولة، في أكثر من 50 جلسة. وأسفر الأسبوع عن الإعلان المشترك حول الشباب والسلام والأمن: 65 مادة كتبها بناة السلام الشباب، ومهّد الطريق لشبكة الاتحاد الأوروبي للشباب والسلام والأمن كاستمرار لهذا العمل.",
+      hubId: "europe",
+      hubs: ["europe", "west-africa", "esa", "lac", "asia-me"],
+      themes: ["participation", "security"],
+      format: "conference",
+      quote: {
+        text: "لنحوّل النوايا الحسنة إلى أفعال حقيقية، والالتزام إلى تغيير دائم.",
+        attribution: "بينيديكتا فون زيهر-توس · جهاز العمل الخارجي الأوروبي",
+      },
+      documents: [
+        {
+          label: "التقرير الكامل للمؤتمر (PDF)",
+          href: "/documents/EU_YPS_2nd_Conference_Report_10_14_Nov_2025.pdf",
+        },
+        {
+          label: "الإعلان المشترك (PDF)",
+          href: "/documents/EU_YPS_2nd_Conference_Joint_Declaration_14_Nov_2025.pdf",
+        },
+        {
+          label: "تقرير السياسات (PDF)",
+          href: "/documents/EU_YPS_2nd_Conference_Policy_Report_Nov_2025.pdf",
+        },
+      ],
+    },
     {
       id: "organised-crime-webinar-2026",
       title: "دور الشباب في منع الجريمة المنظّمة",
@@ -2009,6 +2098,33 @@ const ar: Copy = {
   ],
 
   resources: [
+    {
+      id: "eu-yps-second-conference-report",
+      kind: "brief",
+      title: "المؤتمر الثاني للشباب والسلام والأمن — التقرير الكامل",
+      summary:
+        "التقرير الكامل للمؤتمر الثاني للاتحاد الأوروبي حول الشباب والسلام والأمن وأول أسبوع للشباب والسلام والأمن (بروكسل، 10–14 تشرين الثاني/نوفمبر 2025).",
+      body: "التقرير الكامل للمؤتمر الثاني للاتحاد الأوروبي حول الشباب والسلام والأمن وأول أسبوع للشباب والسلام والأمن، الذي عُقد في بروكسل من 10 إلى 14 تشرين الثاني/نوفمبر 2025، ونظّمه تحالف الاتحاد الأوروبي للشباب والسلام والأمن (بقيادة مشتركة من جهاز العمل الخارجي الأوروبي وSearch for Common Ground والشبكة الفنلندية للشباب والسلام والأمن).\n\nيغطي الملخص التنفيذي، والإعلان المشترك، وملخصات الجلسات على مدار الأسبوع: أكثر من 50 جلسة، بمشاركة أكثر من 200 شخص من أكثر من 85 دولة.\n\nنزّلوا ملف PDF للتقرير الكامل.\n\nراسلوا euypsnet@gmail.com إن احتجتم صيغة ميسّرة.",
+      fileHref: "/documents/EU_YPS_2nd_Conference_Report_10_14_Nov_2025.pdf",
+    },
+    {
+      id: "eu-yps-second-conference-joint-declaration",
+      kind: "brief",
+      title: "المؤتمر الثاني للشباب والسلام والأمن — الإعلان المشترك",
+      summary:
+        "الإعلان المشترك حول الشباب والسلام والأمن، كتبه بناة السلام الشباب في بروكسل في 14 تشرين الثاني/نوفمبر 2025.",
+      body: "الإعلان المشترك حول الشباب والسلام والأمن، وهو الوثيقة الختامية للمؤتمر الثاني للاتحاد الأوروبي حول الشباب والسلام والأمن.\n\nكُتب في بروكسل في 14 تشرين الثاني/نوفمبر 2025 من قبل بناة السلام الشباب المشاركين. يتضمن 65 مادة حول القانون الدولي والحماية، ومشاركة الشباب في حل النزاعات، وترسيخ أجندة الشباب والسلام والأمن مؤسسيًا، والتمويل، والسلامة الرقمية، والتعليم، والمرأة والسلام والأمن، والمناخ.\n\nنزّلوا ملف PDF للإعلان الكامل.\n\nراسلوا euypsnet@gmail.com إن احتجتم صيغة ميسّرة.",
+      fileHref: "/documents/EU_YPS_2nd_Conference_Joint_Declaration_14_Nov_2025.pdf",
+    },
+    {
+      id: "eu-yps-second-conference-policy-report",
+      kind: "brief",
+      title: "المؤتمر الثاني للشباب والسلام والأمن — تقرير السياسات",
+      summary:
+        "قراءة موجّهة نحو السياسات لتقرير المؤتمر الثاني للشباب والسلام والأمن، منظّمة في ثمانية محاور مع توصيات قابلة للتنفيذ.",
+      body: "تقرير سياسات أقصر مبني على التقرير الكامل للمؤتمر الثاني للشباب والسلام والأمن. يلخّص الأسبوع في ثمانية محاور: الحوكمة والمشاركة السياسية، والعدالة المناخية، وعدم المساواة العالمية والمسؤولية، وعدم المساواة الاقتصادية، وبناء السلام ومنع النزاعات، والحماية وحقوق الإنسان، والتعليم، والرقمنة.\n\nيجمع كل محور أهم الخلاصات والتوصيات العملية وأمثلة التوطين من الجلسات، مع ملاحق للقراءة الإضافية.\n\nنزّلوا ملف PDF للتقرير الكامل.\n\nراسلوا euypsnet@gmail.com إن احتجتم صيغة ميسّرة.",
+      fileHref: "/documents/EU_YPS_2nd_Conference_Policy_Report_Nov_2025.pdf",
+    },
     {
       id: "organised-crime-webinar-programme",
       kind: "brief",
