@@ -29,7 +29,7 @@ export const Route = createRootRoute({
         name: "viewport",
         content: "width=device-width, initial-scale=1, viewport-fit=cover",
       },
-      { title: `${APP_NAME} | European Youth Peace and Security Network` },
+      { title: `${APP_NAME} | European Union Youth, Peace and Security Network` },
       { name: "description", content: SEO_DESCRIPTION },
       { name: "keywords", content: SEO_KEYWORDS },
       { name: "author", content: APP_NAME },

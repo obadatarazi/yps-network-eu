@@ -1,15 +1,15 @@
 import { NETWORK_EMAIL, SITE_DOMAIN, SITE_URL } from "@/lib/copy";
 
 export const APP_NAME = "EU YPS Network";
-export const APP_NAME_FULL = "European Youth Peace and Security Network (EYPS Network)";
+export const APP_NAME_FULL = "European Union Youth, Peace and Security Network (EU YPS Network)";
 
 export const SEO_DESCRIPTION =
-  "European Youth Peace and Security Network (EYPS Network) — young activists, advocates, researchers, and changemakers advancing the United Nations Youth, Peace and Security Agenda in more than 82 countries.";
+  "European Union Youth, Peace and Security Network (EU YPS Network) — young activists, advocates, researchers, and changemakers advancing the United Nations Youth, Peace and Security Agenda in more than 82 countries.";
 
 export const SEO_KEYWORDS = [
   "EU YPS Network",
-  "EYPS Network",
-  "European Youth Peace and Security Network",
+  "European Union YPS Network",
+  "European Union Youth, Peace and Security Network",
   "Youth Peace and Security",
   "UNSCR 2250",
   "YPS Agenda",
@@ -43,7 +43,7 @@ export function organizationJsonLd() {
     "@context": "https://schema.org",
     "@type": ["NGO", "Organization"],
     name: APP_NAME_FULL,
-    alternateName: [APP_NAME, "EYPS Network", "EU Youth, Peace and Security Network"],
+    alternateName: [APP_NAME, "European Union YPS Network", "EU Youth, Peace and Security Network"],
     url: SITE_URL,
     logo: `${SITE_URL}/logo.png`,
     image: `${SITE_URL}/og.jpg`,

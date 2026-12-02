@@ -1,6 +1,6 @@
 # YPS Network EU
 
-Website for the **EU Youth, Peace and Security (YPS) Network** — Asia & Middle East region presence. Members, programmes, and join flows in a modern TypeScript stack.
+Website for the **European Union Youth, Peace and Security (YPS) Network** — Asia & Middle East region presence. Members, programmes, and join flows in a modern TypeScript stack.
 
 Maintained by [Obada Al Tarazi](https://github.com/obadatarazi) (Active Member & Web Developer).
 

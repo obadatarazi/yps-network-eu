@@ -269,7 +269,7 @@ const en: Copy = {
   joinCta: "Join the network",
   exploreCta: "Explore the 5 pillars",
   featuredActivity: null,
-  kicker: "EU Youth, Peace and Security Network",
+  kicker: "European Union Youth, Peace and Security Network",
   title: "Youth at the forefront of peace and security across regions in the world",
   sub: "Empowering young people to build inclusive, peaceful and resilient societies in line with the United Nations Youth, Peace and Security Agenda.",
   plainSub:
@@ -287,9 +287,9 @@ const en: Copy = {
   ],
   aboutTitle: "Who We Are",
   about:
-    "The European Youth Peace and Security Network (EYPS Network) is an international network of young activists, advocates, researchers, and changemakers present in more than 82 countries around the world. Founded on the principles and values of the United Nations Youth, Peace and Security (YPS) Agenda — which the European Union helps implement — the network serves as a global platform for dialogue, cooperation, and collective action, enabling young people to actively contribute to the promotion of peace, human security, social cohesion, and sustainable development. Our vision is a world where every young person can help build peaceful, inclusive, and resilient societies. Our mission is to mobilize, connect, and empower young people so they can take part meaningfully in peace, security, and sustainable development.",
+    "The European Union Youth, Peace and Security Network (EU YPS Network) is an international network of young activists, advocates, researchers, and changemakers present in more than 82 countries around the world. Founded on the principles and values of the United Nations Youth, Peace and Security (YPS) Agenda — which the European Union helps implement — the network serves as a global platform for dialogue, cooperation, and collective action, enabling young people to actively contribute to the promotion of peace, human security, social cohesion, and sustainable development. Our vision is a world where every young person can help build peaceful, inclusive, and resilient societies. Our mission is to mobilize, connect, and empower young people so they can take part meaningfully in peace, security, and sustainable development.",
   aboutPlain:
-    "The European Youth Peace and Security Network brings together young activists, advocates, researchers, and changemakers in more than 82 countries. It follows the United Nations Youth, Peace and Security Agenda, which the European Union helps implement. We want every young person to help build peaceful societies, and we work to connect and empower young people so their voices shape peace and security decisions.",
+    "The European Union Youth, Peace and Security Network brings together young activists, advocates, researchers, and changemakers in more than 82 countries. It follows the United Nations Youth, Peace and Security Agenda, which the European Union helps implement. We want every young person to help build peaceful societies, and we work to connect and empower young people so their voices shape peace and security decisions.",
   resolutions: [
     { code: "2250", year: "2015", text: "Recognises young people as partners in preventing conflict and building peace." },
     { code: "2419", year: "2018", text: "Calls for youth participation when peace agreements are negotiated and carried out." },
@@ -304,7 +304,7 @@ const en: Copy = {
   showing: "Now reading",
   hubsTitle: "Our Regions",
   hubsIntro:
-    "The EYPS Network is present in more than 82 countries. To ensure inclusive representation, effective coordination, and a better understanding of local realities, the network relies on a dynamic regional structure coordinated by Regional Administrators.",
+    "The European Union YPS Network is present in more than 82 countries. To ensure inclusive representation, effective coordination, and a better understanding of local realities, the network relies on a dynamic regional structure coordinated by Regional Administrators.",
   hubsHint: "Horizontal tabs. Use Left and Right arrow keys to move.",
   timelineTitle: "Our documented journey",
   timelineIntro:
@@ -702,7 +702,7 @@ const en: Copy = {
   },
   teamTitle: "Regional Administrators",
   teamIntro:
-    "Meet the people coordinating the European Youth, Peace and Security Network — general coordination, regional administrators, and communication.",
+    "Meet the people coordinating the European Union Youth, Peace and Security Network — general coordination, regional administrators, and communication.",
   teamReadMore: "Read more",
   teamClose: "Close biography",
   teamDialogLabel: "Team member biography",
@@ -721,7 +721,7 @@ const en: Copy = {
       role: "Regional Administrator – West Africa",
       image: teamImage("bouraima-kabore"),
       alt: "Portrait of Bouraïma Kaboré",
-      bio: "Bouraïma Kaboré is a project management expert, business development consultant and dedicated advocate for peace, security and social cohesion in Burkina Faso. He holds a Bachelor's degree in Management and Project Management and is currently completing a Master's degree (Master II), alongside several professional certifications in business consulting, monitoring and evaluation, and international consultancy.\n\nWith more than twenty years of community engagement, he has actively contributed to conflict prevention, youth participation in peacebuilding processes, and the promotion of UN Security Council Resolution 2250 on Youth, Peace and Security. He is Founder and President of the Association of Young People for the Promotion of Peace and Reconciliation in the Centre-West Region, and serves as the Youth, Peace and Security Focal Point for UNOWAS.\n\nAs Regional Administrator for West Africa within the European Youth, Peace and Security Network, he is committed to strengthening interregional partnerships, promoting youth leadership and advancing the effective implementation of the Youth, Peace and Security Agenda at the local, national, regional and international levels.",
+      bio: "Bouraïma Kaboré is a project management expert, business development consultant and dedicated advocate for peace, security and social cohesion in Burkina Faso. He holds a Bachelor's degree in Management and Project Management and is currently completing a Master's degree (Master II), alongside several professional certifications in business consulting, monitoring and evaluation, and international consultancy.\n\nWith more than twenty years of community engagement, he has actively contributed to conflict prevention, youth participation in peacebuilding processes, and the promotion of UN Security Council Resolution 2250 on Youth, Peace and Security. He is Founder and President of the Association of Young People for the Promotion of Peace and Reconciliation in the Centre-West Region, and serves as the Youth, Peace and Security Focal Point for UNOWAS.\n\nAs Regional Administrator for West Africa within the European Union Youth, Peace and Security Network, he is committed to strengthening interregional partnerships, promoting youth leadership and advancing the effective implementation of the Youth, Peace and Security Agenda at the local, national, regional and international levels.",
     },
     {
       id: "bertin-cituli",
@@ -729,7 +729,7 @@ const en: Copy = {
       role: "Regional Administrator – Central Africa",
       image: teamImage("bertin-cituli"),
       alt: "Portrait of Bertin Cituli",
-      bio: "Country: DR Congo. Current positions: Deputy National Coordinator, Women for Equal Chances-Congo (WEC-CONGO); Teacher of English; Regional Administrator, EU-YPS Network / Central Africa (volunteering); Programme Manager, Africa-Europe Youth Core Group (volunteering); Country Representative, Youth4Youth Africa (volunteering).\n\nBertin Cituli is a young peacebuilder, environmental specialist, feminist and educator from the Democratic Republic of the Congo. He holds a BA (+5 years) in English and African Culture and is a McKinsey Forward (USA) alumnus.\n\nAs Deputy National Coordinator of Women for Equal Chances-Congo, Programme Manager of the Africa-Europe Youth Core Group and Country Representative of Youth4Youth Africa, he actively promotes youth participation, human rights and sustainable peace. As Regional Administrator for Central Africa within the European Youth, Peace and Security Network, he is committed to advancing the Youth, Peace and Security Agenda through inclusive leadership, regional collaboration and meaningful youth engagement across Africa, Europe and beyond.",
+      bio: "Country: DR Congo. Current positions: Deputy National Coordinator, Women for Equal Chances-Congo (WEC-CONGO); Teacher of English; Regional Administrator, EU-YPS Network / Central Africa (volunteering); Programme Manager, Africa-Europe Youth Core Group (volunteering); Country Representative, Youth4Youth Africa (volunteering).\n\nBertin Cituli is a young peacebuilder, environmental specialist, feminist and educator from the Democratic Republic of the Congo. He holds a BA (+5 years) in English and African Culture and is a McKinsey Forward (USA) alumnus.\n\nAs Deputy National Coordinator of Women for Equal Chances-Congo, Programme Manager of the Africa-Europe Youth Core Group and Country Representative of Youth4Youth Africa, he actively promotes youth participation, human rights and sustainable peace. As Regional Administrator for Central Africa within the European Union Youth, Peace and Security Network, he is committed to advancing the Youth, Peace and Security Agenda through inclusive leadership, regional collaboration and meaningful youth engagement across Africa, Europe and beyond.",
     },
     {
       id: "fatuma-adokorach",
@@ -737,7 +737,7 @@ const en: Copy = {
       role: "Regional Administrator – Eastern and Southern Africa",
       image: teamImage("fatuma-adokorach"),
       alt: "Portrait of Fatuma Adokorach",
-      bio: "Fatuma Adokorach is a Ugandan youth leader, peacebuilder and community advocate committed to advancing inclusive peace, justice and resilience in conflict-affected communities (Gulu, Northern Uganda). She is pursuing a Bachelor's Degree in International Relations and Security Studies at Gulu University, where her research focuses on regional integration as a pathway to peace and security in East Africa.\n\nHer work centres on youth empowerment, peacebuilding, human rights and community development. She has actively contributed to youth-led initiatives such as the Youth Advocacy Network and Rocco Paco, promoting civic engagement and meaningful participation in peace processes.\n\nCurrently serving as Regional Administrator for Eastern and Southern Africa within the European Youth, Peace and Security Network, she supports coordination and engagement across the region. Fatuma is motivated to strengthen youth voices, foster collaboration, and advance the Youth, Peace and Security Agenda through inclusive and sustainable approaches.",
+      bio: "Fatuma Adokorach is a Ugandan youth leader, peacebuilder and community advocate committed to advancing inclusive peace, justice and resilience in conflict-affected communities (Gulu, Northern Uganda). She is pursuing a Bachelor's Degree in International Relations and Security Studies at Gulu University, where her research focuses on regional integration as a pathway to peace and security in East Africa.\n\nHer work centres on youth empowerment, peacebuilding, human rights and community development. She has actively contributed to youth-led initiatives such as the Youth Advocacy Network and Rocco Paco, promoting civic engagement and meaningful participation in peace processes.\n\nCurrently serving as Regional Administrator for Eastern and Southern Africa within the European Union Youth, Peace and Security Network, she supports coordination and engagement across the region. Fatuma is motivated to strengthen youth voices, foster collaboration, and advance the Youth, Peace and Security Agenda through inclusive and sustainable approaches.",
     },
     {
       id: "kasim-ahmed",
@@ -851,7 +851,7 @@ const en: Copy = {
     popups: "The print window was blocked. Allow pop-ups or use download instead.",
   },
   footerBlurb:
-    "The European Youth Peace and Security Network (EYPS Network) mobilises young people worldwide for peace, security, and sustainable development, in line with the United Nations YPS Agenda.",
+    "The European Union Youth, Peace and Security Network (EU YPS Network) mobilises young people worldwide for peace, security, and sustainable development, in line with the United Nations YPS Agenda.",
   footerNav: "Site pages",
   privacyTitle: "Privacy",
   privacy:
@@ -860,7 +860,7 @@ const en: Copy = {
   backToTop: "Back to top",
   sitemapLabel: "Sitemap",
   llmsLabel: "LLM info",
-  rights: "European Youth Peace and Security Network (EYPS Network).",
+  rights: "European Union Youth, Peace and Security Network (EU YPS Network).",
   madeBy: "Website by",
   madeByName: "Obada Altarazi",
   madeBySite: "cupcoding.com",
@@ -990,7 +990,7 @@ const en: Copy = {
       id: "europe",
       title: "Europe",
       lede: "European members linking local work to the UN YPS Agenda.",
-      body: "The Europe region connects European youth platforms to the global EYPS Network and to European Union conversations on implementing the United Nations Youth, Peace and Security Agenda. Inquiries for the wider network can start at the shared mailbox.",
+      body: "The Europe region connects European youth platforms to the global European Union YPS Network and to European Union conversations on implementing the United Nations Youth, Peace and Security Agenda. Inquiries for the wider network can start at the shared mailbox.",
       plain:
         "In Europe, members connect European youth groups with the global network and with EU talks on putting the UN Youth, Peace and Security Agenda into practice.",
       points: [
@@ -1022,7 +1022,7 @@ const en: Copy = {
       points: [
         "Connect activists across borders on shared challenges.",
         "Support dialogue, education, and networking spaces.",
-        "Link local priorities to the global EYPS Network.",
+        "Link local priorities to the global European Union YPS Network.",
       ],
     },
   ],
@@ -1362,9 +1362,9 @@ const ar: Copy = {
   ],
   aboutTitle: "من نحن",
   about:
-    "الشبكة الأوروبية للشباب والسلام والأمن (شبكة EYPS) شبكة دولية من الناشطين الشباب والمناصرين والباحثين وصانعي التغيير، حاضرة في أكثر من 82 بلدًا حول العالم. تأسست على مبادئ أجندة الأمم المتحدة للشباب والسلام والأمن وقيمها — التي يساعد الاتحاد الأوروبي على تنفيذها — وتعمل كمنصة عالمية للحوار والتعاون والعمل الجماعي، لتمكين الشباب من الإسهام في تعزيز السلام والأمن الإنساني والتماسك الاجتماعي والتنمية المستدامة. رؤيتنا عالم يستطيع فيه كل شاب وشابة المساهمة في بناء مجتمعات سلمية وشاملة ومرنة. مهمتنا تعبئة الشباب وربطهم وتمكينهم ليشاركوا مشاركة هادفة في عمليات السلام والأمن والتنمية المستدامة.",
+    "شبكة الاتحاد الأوروبي للشباب والسلام والأمن (EU YPS) شبكة دولية من الناشطين الشباب والمناصرين والباحثين وصانعي التغيير، حاضرة في أكثر من 82 بلدًا حول العالم. تأسست على مبادئ أجندة الأمم المتحدة للشباب والسلام والأمن وقيمها — التي يساعد الاتحاد الأوروبي على تنفيذها — وتعمل كمنصة عالمية للحوار والتعاون والعمل الجماعي، لتمكين الشباب من الإسهام في تعزيز السلام والأمن الإنساني والتماسك الاجتماعي والتنمية المستدامة. رؤيتنا عالم يستطيع فيه كل شاب وشابة المساهمة في بناء مجتمعات سلمية وشاملة ومرنة. مهمتنا تعبئة الشباب وربطهم وتمكينهم ليشاركوا مشاركة هادفة في عمليات السلام والأمن والتنمية المستدامة.",
   aboutPlain:
-    "تجمع الشبكة الأوروبية للشباب والسلام والأمن ناشطين ومناصرين وباحثين وصانعي تغيير شباب في أكثر من 82 بلدًا. تتبع أجندة الأمم المتحدة للشباب والسلام والأمن، التي يساعد الاتحاد الأوروبي على تنفيذها. نريد لكل شاب وشابة أن يساعد في بناء مجتمعات سلمية، ونعمل على ربط الشباب وتمكينهم حتى تُسمع أصواتهم في قرارات السلام والأمن.",
+    "تجمع شبكة الاتحاد الأوروبي للشباب والسلام والأمن ناشطين ومناصرين وباحثين وصانعي تغيير شباب في أكثر من 82 بلدًا. تتبع أجندة الأمم المتحدة للشباب والسلام والأمن، التي يساعد الاتحاد الأوروبي على تنفيذها. نريد لكل شاب وشابة أن يساعد في بناء مجتمعات سلمية، ونعمل على ربط الشباب وتمكينهم حتى تُسمع أصواتهم في قرارات السلام والأمن.",
   resolutions: [
     { code: "2250", year: "2015", text: "يعترف بالشباب شركاء في منع النزاع وبناء السلام." },
     { code: "2419", year: "2018", text: "يدعو إلى مشاركة الشباب عند التفاوض على اتفاقات السلام وتنفيذها." },
@@ -1378,7 +1378,7 @@ const ar: Copy = {
   showing: "تقرأ الآن",
   hubsTitle: "أقاليمنا",
   hubsIntro:
-    "شبكة EYPS حاضرة في أكثر من 82 بلدًا. لضمان تمثيل شامل وتنسيق فعّال وفهم أفضل للواقع المحلي، تعتمد الشبكة هيكلًا إقليميًا ديناميكيًا ينسّقه المسؤولون الإقليميون.",
+    "شبكة الاتحاد الأوروبي للشباب والسلام والأمن حاضرة في أكثر من 82 بلدًا. لضمان تمثيل شامل وتنسيق فعّال وفهم أفضل للواقع المحلي، تعتمد الشبكة هيكلًا إقليميًا ديناميكيًا ينسّقه المسؤولون الإقليميون.",
   hubsHint: "ألسنة أفقية. استخدم سهمي اليمين واليسار للتنقل.",
   timelineTitle: "رحلتنا الموثّقة",
   timelineIntro:
@@ -1772,7 +1772,7 @@ const ar: Copy = {
   },
   teamTitle: "المسؤولون الإقليميون",
   teamIntro:
-    "تعرّف على من ينسّقون الشبكة الأوروبية للشباب والسلام والأمن — التنسيق العام، والمسؤولون الإقليميون، والتواصل.",
+    "تعرّف على من ينسّقون شبكة الاتحاد الأوروبي للشباب والسلام والأمن — التنسيق العام، والمسؤولون الإقليميون، والتواصل.",
   teamReadMore: "اقرأ المزيد",
   teamClose: "إغلاق السيرة",
   teamDialogLabel: "سيرة عضو الفريق",
@@ -1807,7 +1807,7 @@ const ar: Copy = {
       role: "مسؤولة إقليمية – شرق أفريقيا والجنوب الأفريقي",
       image: teamImage("fatuma-adokorach"),
       alt: "صورة فاتوما أدوكوراتش",
-      bio: "فاتوما أدوكوراتش قائدة شبابية أوغندية وبانية سلام ومدافعة مجتمعية ملتزمة بالسلام الشامل والعدالة والمرونة في المجتمعات المتأثرة بالنزاع (غولو، شمال أوغندا). تدرس درجة البكالوريوس في العلاقات الدولية ودراسات الأمن في جامعة غولو، وتركّز أبحاثها على التكامل الإقليمي كمسار للسلام والأمن في شرق أفريقيا.\n\nيتمحور عملها حول تمكين الشباب وبناء السلام وحقوق الإنسان والتنمية المجتمعية. ساهمت في مبادرات يقودها الشباب مثل شبكة مناصرة الشباب وروكو باكو، لتعزيز المشاركة المدنية والمشاركة الهادفة في عمليات السلام.\n\nتعمل حاليًا مسؤولة إقليمية لشرق أفريقيا والجنوب الأفريقي ضمن الشبكة الأوروبية للشباب والسلام والأمن، وتدعم التنسيق والمشاركة عبر الإقليم. تدفعها الرغبة في تعزيز أصوات الشباب وتعزيز التعاون ودفع أجندة الشباب والسلام والأمن عبر مقاربات شاملة ومستدامة.",
+      bio: "فاتوما أدوكوراتش قائدة شبابية أوغندية وبانية سلام ومدافعة مجتمعية ملتزمة بالسلام الشامل والعدالة والمرونة في المجتمعات المتأثرة بالنزاع (غولو، شمال أوغندا). تدرس درجة البكالوريوس في العلاقات الدولية ودراسات الأمن في جامعة غولو، وتركّز أبحاثها على التكامل الإقليمي كمسار للسلام والأمن في شرق أفريقيا.\n\nيتمحور عملها حول تمكين الشباب وبناء السلام وحقوق الإنسان والتنمية المجتمعية. ساهمت في مبادرات يقودها الشباب مثل شبكة مناصرة الشباب وروكو باكو، لتعزيز المشاركة المدنية والمشاركة الهادفة في عمليات السلام.\n\nتعمل حاليًا مسؤولة إقليمية لشرق أفريقيا والجنوب الأفريقي ضمن شبكة الاتحاد الأوروبي للشباب والسلام والأمن، وتدعم التنسيق والمشاركة عبر الإقليم. تدفعها الرغبة في تعزيز أصوات الشباب وتعزيز التعاون ودفع أجندة الشباب والسلام والأمن عبر مقاربات شاملة ومستدامة.",
     },
     {
       id: "kasim-ahmed",
@@ -1921,7 +1921,7 @@ const ar: Copy = {
     popups: "نُفذة الطباعة محجوبة. اسمح بالنوافذ المنبثقة أو استخدم التنزيل.",
   },
   footerBlurb:
-    "تعبّئ الشبكة الأوروبية للشباب والسلام والأمن (شبكة EYPS) الشباب حول العالم من أجل السلام والأمن والتنمية المستدامة، بما يتسق مع أجندة الأمم المتحدة للشباب والسلام والأمن.",
+    "تعبّئ شبكة الاتحاد الأوروبي للشباب والسلام والأمن (EU YPS) الشباب حول العالم من أجل السلام والأمن والتنمية المستدامة، بما يتسق مع أجندة الأمم المتحدة للشباب والسلام والأمن.",
   footerNav: "صفحات الموقع",
   privacyTitle: "الخصوصية",
   privacy:
@@ -1930,7 +1930,7 @@ const ar: Copy = {
   backToTop: "العودة إلى الأعلى",
   sitemapLabel: "خريطة الموقع",
   llmsLabel: "معلومات للذكاء الاصطناعي",
-  rights: "الشبكة الأوروبية للشباب والسلام والأمن (شبكة EYPS).",
+  rights: "شبكة الاتحاد الأوروبي للشباب والسلام والأمن (EU YPS).",
   madeBy: "الموقع من إعداد",
   madeByName: "عبادة الطرزي",
   madeBySite: "cupcoding.com",
@@ -2060,7 +2060,7 @@ const ar: Copy = {
       id: "europe",
       title: "أوروبا",
       lede: "أعضاء أوروبيون يربطون العمل المحلي بأجندة الأمم المتحدة للشباب والسلام والأمن.",
-      body: "يربط إقليم أوروبا منصات الشباب الأوروبية بشبكة EYPS العالمية وبمحادثات الاتحاد الأوروبي حول تنفيذ أجندة الأمم المتحدة للشباب والسلام والأمن. يمكن أن تبدأ استفسارات الشبكة الأوسع من صندوق البريد المشترك.",
+      body: "يربط إقليم أوروبا منصات الشباب الأوروبية بشبكة الاتحاد الأوروبي للشباب والسلام والأمن العالمية وبمحادثات الاتحاد الأوروبي حول تنفيذ أجندة الأمم المتحدة للشباب والسلام والأمن. يمكن أن تبدأ استفسارات الشبكة الأوسع من صندوق البريد المشترك.",
       plain:
         "في أوروبا يربط الأعضاء المجموعات الشبابية الأوروبية بالشبكة العالمية وبمحادثات الاتحاد الأوروبي حول وضع أجندة الأمم المتحدة للشباب والسلام والأمن موضع التنفيذ.",
       points: [
@@ -2092,7 +2092,7 @@ const ar: Copy = {
       points: [
         "ربط الناشطين عبر الحدود حول التحديات المشتركة.",
         "دعم فضاءات الحوار والتعليم والتواصل.",
-        "ربط الأولويات المحلية بشبكة EYPS العالمية.",
+        "ربط الأولويات المحلية بشبكة الاتحاد الأوروبي للشباب والسلام والأمن العالمية.",
       ],
     },
   ],

@@ -54,14 +54,14 @@ function absolute(path: string) {
 const PAGE_META: Record<SitePageId, Record<Lang, { title: string; description: string }>> = {
   home: {
     en: {
-      title: `${APP_NAME} | European Youth Peace and Security Network`,
+      title: `${APP_NAME} | European Union Youth, Peace and Security Network`,
       description:
-        "European Youth Peace and Security Network (EYPS Network) — young activists, advocates, researchers, and changemakers advancing the United Nations Youth, Peace and Security Agenda in more than 82 countries.",
+        "European Union Youth, Peace and Security Network (EU YPS Network) — young activists, advocates, researchers, and changemakers advancing the United Nations Youth, Peace and Security Agenda in more than 82 countries.",
     },
     ar: {
-      title: `${APP_NAME} | الشبكة الأوروبية للشباب والسلام والأمن`,
+      title: `${APP_NAME} | شبكة الاتحاد الأوروبي للشباب والسلام والأمن`,
       description:
-        "الشبكة الأوروبية للشباب والسلام والأمن — ناشطون ومناصرون وباحثون شباب يعملون على تعزيز أجندة الأمم المتحدة للشباب والسلام والأمن في أكثر من 82 دولة.",
+        "شبكة الاتحاد الأوروبي للشباب والسلام والأمن — ناشطون ومناصرون وباحثون شباب يعملون على تعزيز أجندة الأمم المتحدة للشباب والسلام والأمن في أكثر من 82 دولة.",
     },
   },
   pillars: {
@@ -80,23 +80,23 @@ const PAGE_META: Record<SitePageId, Record<Lang, { title: string; description: s
     en: {
       title: `Regions | ${APP_NAME}`,
       description:
-        "Regional structure of the European Youth Peace and Security Network across Africa, Europe, Latin America and the Caribbean, Asia and the Middle East.",
+        "Regional structure of the European Union Youth, Peace and Security Network across Africa, Europe, Latin America and the Caribbean, Asia and the Middle East.",
     },
     ar: {
       title: `الأقاليم | ${APP_NAME}`,
       description:
-        "الهيكل الإقليمي للشبكة الأوروبية للشباب والسلام والأمن في أفريقيا وأوروبا وأمريكا اللاتينية والكاريبي وآسيا والشرق الأوسط.",
+        "الهيكل الإقليمي لشبكة الاتحاد الأوروبي للشباب والسلام والأمن في أفريقيا وأوروبا وأمريكا اللاتينية والكاريبي وآسيا والشرق الأوسط.",
     },
   },
   team: {
     en: {
       title: `Meet the Team | ${APP_NAME}`,
       description:
-        "Regional Administrators and coordinators of the European Youth Peace and Security Network (EYPS Network).",
+        "Regional Administrators and coordinators of the European Union Youth, Peace and Security Network (EU YPS Network).",
     },
     ar: {
       title: `تعرّف على الفريق | ${APP_NAME}`,
-      description: "المنسقون والمسؤولون الإقليميون في الشبكة الأوروبية للشباب والسلام والأمن.",
+      description: "المنسقون والمسؤولون الإقليميون في شبكة الاتحاد الأوروبي للشباب والسلام والأمن.",
     },
   },
   activities: {
@@ -115,24 +115,24 @@ const PAGE_META: Record<SitePageId, Record<Lang, { title: string; description: s
     en: {
       title: `Resources | ${APP_NAME}`,
       description:
-        "Downloadable policy briefs, toolkits, and training notes from the European Youth Peace and Security Network.",
+        "Downloadable policy briefs, toolkits, and training notes from the European Union Youth, Peace and Security Network.",
     },
     ar: {
       title: `الموارد | ${APP_NAME}`,
       description:
-        "موجزات سياسات وأدلة عملية ومواد تدريبية قابلة للتنزيل من الشبكة الأوروبية للشباب والسلام والأمن.",
+        "موجزات سياسات وأدلة عملية ومواد تدريبية قابلة للتنزيل من شبكة الاتحاد الأوروبي للشباب والسلام والأمن.",
     },
   },
   join: {
     en: {
       title: `Join | ${APP_NAME}`,
       description:
-        "Contact the European Youth Peace and Security Network. Prepare a message from your browser — nothing is uploaded to a server.",
+        "Contact the European Union Youth, Peace and Security Network. Prepare a message from your browser — nothing is uploaded to a server.",
     },
     ar: {
       title: `انضم | ${APP_NAME}`,
       description:
-        "تواصل مع الشبكة الأوروبية للشباب والسلام والأمن. جهّز رسالتك من متصفحك — لا يُرفع أي شيء إلى خادم.",
+        "تواصل مع شبكة الاتحاد الأوروبي للشباب والسلام والأمن. جهّز رسالتك من متصفحك — لا يُرفع أي شيء إلى خادم.",
     },
   },
 };

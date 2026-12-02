@@ -1,8 +1,8 @@
 # EU YPS Network
 
-> European Youth Peace and Security Network (EYPS Network) — an international network of young activists, advocates, researchers, and changemakers present in more than 82 countries, advancing the United Nations Youth, Peace and Security Agenda (which the European Union helps implement).
+> European Union Youth, Peace and Security Network (EU YPS Network) — an international network of young activists, advocates, researchers, and changemakers present in more than 82 countries, advancing the United Nations Youth, Peace and Security Agenda (which the European Union helps implement).
 
-The official website for the EU YPS / EYPS Network. Content reflects the network’s regional structure and the United Nations Youth, Peace and Security Agenda.
+The official website for the European Union YPS Network. Content reflects the network’s regional structure and the United Nations Youth, Peace and Security Agenda.
 
 ## Site
 
@@ -16,7 +16,7 @@ The official website for the EU YPS / EYPS Network. Content reflects the network
 
 ## Key facts
 
-- Name: European Youth Peace and Security Network (EYPS Network)
+- Name: European Union Youth, Peace and Security Network (EU YPS Network)
 - Short name: EU YPS Network
 - Founded: 2025
 - Contact: euypsnet@gmail.com
