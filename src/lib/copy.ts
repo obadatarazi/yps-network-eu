@@ -540,7 +540,7 @@ const en: Copy = {
       when: "12 November 2026 · 15:30–17:00 CET (public session; closed hearing 10 November)",
       where: "Hybrid · Brussels (EEAS COR 04/A522) & online · Central Africa & Europe",
       summary:
-        "Public hybrid conference on conflict minerals and youth-responsive mineral governance — following a closed-door hearing with young activists from affected areas (10 November). Panellists from EEAS and the EU YPS Network debate the legal framework, needs on the ground, and concrete follow-up actions.",
+        "Public hybrid conference on conflict minerals and youth-responsive mineral governance — following a closed-door hearing with young activists from affected areas (10 November). Panellists from EEAS and the EU YPS Network debate the legal framework, needs on the ground, and concrete follow-up actions. The final report of both sessions is published.",
       hubId: "central-africa",
       hubs: ["central-africa", "europe"],
       themes: ["security", "participation"],
@@ -550,6 +550,10 @@ const en: Copy = {
         attribution: "Conflict minerals conference · November 2026",
       },
       documents: [
+        {
+          label: "Final report (PDF)",
+          href: "/documents/Conflict_Minerals_Conference_Final_Report_10_12_Nov_2026.pdf",
+        },
         {
           label: "Concept note (PDF)",
           href: "/documents/Conflict_Minerals_Conference_Concept_Note_12_Nov_2026.pdf",
@@ -567,7 +571,7 @@ const en: Copy = {
       when: "17–18 November 2026",
       where: "Brussels · Schuman Security and Defence Forum youth track",
       summary:
-        "Youth track participants met EU institutions, EEAS desks and the EEAS Secretary General, and spoke in the Forum closing plenary — carrying priorities from Ukraine, Syria, Afghanistan, the Western Balkans, Latin America and the Caribbean, and Africa into the Schuman Forum debate, with concrete follow-up steps by region.",
+        "Youth track participants met EU institutions, EEAS desks and the EEAS Secretary General, and spoke in the Forum closing plenary — carrying priorities from Ukraine, Syria, Afghanistan, the Western Balkans, Latin America and the Caribbean, and Africa into the Schuman Forum debate, with concrete follow-up steps by region. The final report, written by the participants and completed on 11 December 2026, is published.",
       hubId: "europe",
       hubs: ["europe", "asia-me", "lac", "west-africa", "central-africa", "esa"],
       themes: ["security", "participation"],
@@ -577,6 +581,10 @@ const en: Copy = {
         attribution: "Schuman Forum youth track · Flash Communiqué",
       },
       documents: [
+        {
+          label: "Final report (PDF)",
+          href: "/documents/Schuman_Forum_Youth_Track_Final_Report_17_18_Nov_2026.pdf",
+        },
         {
           label: "Flash Communiqué (PDF)",
           href: "/documents/Schuman_Forum_Youth_Track_Flash_Communique_17_18_Nov_2026.pdf",
@@ -594,7 +602,7 @@ const en: Copy = {
       when: "20 November 2026 · 18:00–19:30 GMT",
       where: "Online · West Africa hub · English with translation",
       summary:
-        "General Theme 1 webinar on Youth, Peace and Security fundamentals for the West Africa hub — covering UNSCR 2250 and 1325 and the five YPS pillars, youth actor mapping, myths and realities about youth as perpetrators versus peacebuilders, and the role of ECOWAS and the AU in promoting youth participation. Speaker slides in French: Wakiyatou Kobre on myths and realities, and Aissata Diallo Dieng on ECOWAS and the African Union.",
+        "General Theme 1 webinar on Youth, Peace and Security fundamentals for the West Africa hub — covering UNSCR 2250 and 1325 and the five YPS pillars, youth actor mapping, myths and realities about youth as perpetrators versus peacebuilders, and the role of ECOWAS and the AU in promoting youth participation. The activity report records 42 participants. Speaker slides in French: Wakiyatou Kobre on myths and realities, and Aissata Diallo Dieng on ECOWAS and the African Union.",
       hubId: "west-africa",
       hubs: ["west-africa"],
       themes: ["participation", "security"],
@@ -604,6 +612,10 @@ const en: Copy = {
         attribution: "West Africa webinar · November 2026",
       },
       documents: [
+        {
+          label: "Activity report (PDF)",
+          href: "/documents/EU_YPS_West_Africa_Webinar_Activity_Report_20_Nov_2026.pdf",
+        },
         {
           label: "Concept note (PDF)",
           href: "/documents/EU_YPS_West_Africa_Webinar_Concept_Note_20_Nov_2026.pdf",
@@ -1136,6 +1148,15 @@ const en: Copy = {
       fileHref: "/documents/Schuman_Forum_Youth_Track_Flash_Communique_17_18_Nov_2026.pdf",
     },
     {
+      id: "schuman-forum-youth-track-final-report",
+      kind: "brief",
+      title: "Schuman Forum Youth Track — Final report",
+      summary:
+        "Final report of the Schuman Security and Defence Forum 2026 youth track (Brussels, 17–18 November 2026), written by the young peacebuilders who took part.",
+      body: "Final report of the Schuman Security and Defence Forum 2026 Youth Track, completed on 11 December 2026 by the young peacebuilders who participated. Co-funded by the European Union. The report states that debate and independent judgement were encouraged, so the views in it are the participants’ and might not reflect those of the European Union.\n\nCovers the 17–18 November meetings at EEAS Headquarters in Brussels — including DG MENA, DG Education and Culture, DG International Partnerships, EEAS geographical desks, the EEAS Secretary General, the Nigerian Youth Sounding Board, UNDP and OHCHR — and the priorities participants brought from Afghanistan, Palestine, Syria, the Western Balkans, Ukraine, and Latin America and the Caribbean.\n\nIncludes follow-up steps (EEAS desks, the EU–CELAC Summit, the Syria Day of Dialogue, and the EU Youth Action Plan II task force), lessons on meaningful participation, and the final programme. A colleague from Uganda could not obtain a visa to join in person.\n\nDownload the PDF for the full report.\n\nContact euypsnet@gmail.com if you need an accessible format.",
+      fileHref: "/documents/Schuman_Forum_Youth_Track_Final_Report_17_18_Nov_2026.pdf",
+    },
+    {
       id: "schuman-forum-youth-track-final-programme",
       kind: "brief",
       title: "Schuman Forum Youth Track — Final programme",
@@ -1152,6 +1173,15 @@ const en: Copy = {
         "Concept note for the West Africa hub webinar Demystifying YPS in West Africa (20 November 2026).",
       body: "Concept note for the EU YPS West Africa Network regional webinar “Demystifying Youth, Peace, and Security (YPS) in West Africa: Fundamentals, Frameworks, and Regional Dynamics” (20 November 2026, 18:00–19:30 GMT, online).\n\nCovers background and rationale, grounding in UNSCR 2250/2419/2535 and the five YPS pillars, deconstructing myths about youth, youth actor mapping, and institutional synergies with ECOWAS and the African Union, plus expected outcomes including a Regional Youth Actor Directory and policy brief.\n\nDownload the PDF for the full note.\n\nContact euypsnet@gmail.com if you need an accessible format.",
       fileHref: "/documents/EU_YPS_West_Africa_Webinar_Concept_Note_20_Nov_2026.pdf",
+    },
+    {
+      id: "west-africa-webinar-activity-report",
+      kind: "brief",
+      title: "West Africa webinar — Activity report",
+      summary:
+        "Activity report from the West Africa hub webinar on Youth, Peace and Security fundamentals (20 November 2026), with 42 participants.",
+      body: "Activity report of the EU-YPS West Africa Network webinar on Youth, Peace and Security fundamentals (20 November 2026, online).\n\nModerated by Frederick Eyram Apana (Coordinator, EU-YPS Ghana). Opening remarks by Patricia Z. Gaye and Rok Koželj. Presentations by W.H. Kobina on UNSCR 2250 and 1325 and the five YPS pillars, Abass Umar Thullah on youth mapping in West Africa, Wakiyatou Kobre on myths and realities about youth as perpetrators versus peacebuilders, and Aissata Diallo Dieng on the roles of ECOWAS and the African Union.\n\nThe report records 42 participants from around the world, a question-and-answer segment, and a shared call to move from consultation to youth co-leadership, to fund National Action Plans, and to keep cross-border solidarity among young peacebuilders.\n\nDownload the PDF for the full report.\n\nContact euypsnet@gmail.com if you need an accessible format.",
+      fileHref: "/documents/EU_YPS_West_Africa_Webinar_Activity_Report_20_Nov_2026.pdf",
     },
     {
       id: "west-africa-webinar-agenda",
@@ -1242,6 +1272,15 @@ const en: Copy = {
         "Concept note for the hybrid conference on conflict minerals (Brussels & online, 10 and 12 November 2026).",
       body: "Concept note for the EU YPS Network–linked conference on conflict minerals and youth-responsive mineral governance.\n\nCovers background on artisanal mining and conflict-linked supply chains in central Africa, the EU Conflict Minerals Regulation (2017/821) and critical raw materials, a closed-door youth hearing (10 November), and the public solutions session (12 November, 15:30–17:00).\n\nDownload the PDF for the full note.\n\nContact euypsnet@gmail.com if you need an accessible format.",
       fileHref: "/documents/Conflict_Minerals_Conference_Concept_Note_12_Nov_2026.pdf",
+    },
+    {
+      id: "conflict-minerals-final-report",
+      kind: "brief",
+      title: "Conflict minerals conference — Final report",
+      summary:
+        "Final report of the two-part event on conflict minerals, human security and responsible sourcing (10 and 12 November 2026).",
+      body: "Report on the two-part event: a closed-door hearing on 10 November 2026 and an open hybrid session on 12 November 2026 (Brussels and online).\n\nCovers participant testimony from Central Africa on artisanal mining, the impact on young people and children, risks faced by women and girls, weak accountability for reporting abuses, and cross-border mineral flows. The open session sets those accounts beside the EU policy picture, including the Conflict Minerals Regulation, corporate sustainability due diligence, and the Critical Raw Materials Act, and the gap between standards and what communities experience.\n\nSeven recommendations are addressed to the EU and to governments concerned: stronger due diligence, closer scrutiny of cross-border trade, fuller use of diplomatic instruments, support for local civil society, young people as partners, safeguards for women and girls, and a real local share of the benefits of extraction.\n\nThe report presents hearing accounts as participant testimony. On cross-border claims it notes that they were not independently verified.\n\nDownload the PDF for the full report.\n\nContact euypsnet@gmail.com if you need an accessible format.",
+      fileHref: "/documents/Conflict_Minerals_Conference_Final_Report_10_12_Nov_2026.pdf",
     },
     {
       id: "conflict-minerals-program",
@@ -1614,7 +1653,7 @@ const ar: Copy = {
       when: "12 تشرين الثاني/نوفمبر 2026 · 15:30–17:00 بتوقيت وسط أوروبا (جلسة عامة؛ جلسة استماع مغلقة في 10 تشرين الثاني/نوفمبر)",
       where: "هجين · بروكسل (EEAS COR 04/A522) وعبر الإنترنت · وسط أفريقيا وأوروبا",
       summary:
-        "مؤتمر هجين عام حول معادن النزاع وحوكمة المعادن المستجيبة للشباب — بعد جلسة استماع مغلقة مع ناشطين شباب من المناطق المتأثرة (10 تشرين الثاني/نوفمبر). يناقش متحدثون من دائرة العمل الخارجي الأوروبي وشبكة الاتحاد الأوروبي للشباب والسلام والأمن الإطار القانوني والاحتياجات على الأرض ومتابعات ملموسة.",
+        "مؤتمر هجين عام حول معادن النزاع وحوكمة المعادن المستجيبة للشباب — بعد جلسة استماع مغلقة مع ناشطين شباب من المناطق المتأثرة (10 تشرين الثاني/نوفمبر). يناقش متحدثون من دائرة العمل الخارجي الأوروبي وشبكة الاتحاد الأوروبي للشباب والسلام والأمن الإطار القانوني والاحتياجات على الأرض ومتابعات ملموسة. التقرير النهائي للجلستين منشور.",
       hubId: "central-africa",
       hubs: ["central-africa", "europe"],
       themes: ["security", "participation"],
@@ -1624,6 +1663,10 @@ const ar: Copy = {
         attribution: "مؤتمر معادن النزاع · تشرين الثاني/نوفمبر 2026",
       },
       documents: [
+        {
+          label: "التقرير النهائي (PDF)",
+          href: "/documents/Conflict_Minerals_Conference_Final_Report_10_12_Nov_2026.pdf",
+        },
         {
           label: "المذكرة المفاهيمية (PDF)",
           href: "/documents/Conflict_Minerals_Conference_Concept_Note_12_Nov_2026.pdf",
@@ -1641,7 +1684,7 @@ const ar: Copy = {
       when: "17–18 تشرين الثاني/نوفمبر 2026",
       where: "بروكسل · مسار الشباب في منتدى شومان للأمن والدفاع",
       summary:
-        "التقى مشاركو مسار الشباب بمؤسسات الاتحاد الأوروبي ومكاتب دائرة العمل الخارجي الأوروبي والأمين العام للدائرة، وتحدثوا في الجلسة الختامية للمنتدى — ناقلين أولويات من أوكرانيا وسوريا وأفغانستان والبلقان الغربي وأمريكا اللاتينية والكاريبي وأفريقيا إلى نقاش منتدى شومان، مع خطوات متابعة ملموسة حسب الإقليم.",
+        "التقى مشاركو مسار الشباب بمؤسسات الاتحاد الأوروبي ومكاتب دائرة العمل الخارجي الأوروبي والأمين العام للدائرة، وتحدثوا في الجلسة الختامية للمنتدى — ناقلين أولويات من أوكرانيا وسوريا وأفغانستان والبلقان الغربي وأمريكا اللاتينية والكاريبي وأفريقيا إلى نقاش منتدى شومان، مع خطوات متابعة ملموسة حسب الإقليم. التقرير النهائي، كتبه المشاركون وأُنجز في 11 كانون الأول/ديسمبر 2026، منشور.",
       hubId: "europe",
       hubs: ["europe", "asia-me", "lac", "west-africa", "central-africa", "esa"],
       themes: ["security", "participation"],
@@ -1651,6 +1694,10 @@ const ar: Copy = {
         attribution: "مسار شباب منتدى شومان · بيان فلاش",
       },
       documents: [
+        {
+          label: "التقرير النهائي (PDF)",
+          href: "/documents/Schuman_Forum_Youth_Track_Final_Report_17_18_Nov_2026.pdf",
+        },
         {
           label: "بيان فلاش (PDF)",
           href: "/documents/Schuman_Forum_Youth_Track_Flash_Communique_17_18_Nov_2026.pdf",
@@ -1668,7 +1715,7 @@ const ar: Copy = {
       when: "20 تشرين الثاني/نوفمبر 2026 · 18:00–19:30 بتوقيت غرينيتش",
       where: "عبر الإنترنت · مركز غرب أفريقيا · الإنجليزية مع ترجمة",
       summary:
-        "ندوة الموضوع العام 1 حول أساسيات أجندة الشباب والسلام والأمن لمركز غرب أفريقيا — تغطي قراري مجلس الأمن 2250 و1325 والركائز الخمس، ورسم خريطة الفاعلين الشباب، والأساطير والحقائق حول الشباب كمرتكبين مقابل بناة سلام، ودور إيكواس والاتحاد الأفريقي في تعزيز مشاركة الشباب. الشرائح بالفرنسية: واكياتو كوبري حول الأساطير والحقائق، وعيساتا ديالو ديينغ حول إيكواس والاتحاد الأفريقي.",
+        "ندوة الموضوع العام 1 حول أساسيات أجندة الشباب والسلام والأمن لمركز غرب أفريقيا — تغطي قراري مجلس الأمن 2250 و1325 والركائز الخمس، ورسم خريطة الفاعلين الشباب، والأساطير والحقائق حول الشباب كمرتكبين مقابل بناة سلام، ودور إيكواس والاتحاد الأفريقي في تعزيز مشاركة الشباب. يسجّل تقرير النشاط 42 مشاركًا. الشرائح بالفرنسية: واكياتو كوبري حول الأساطير والحقائق، وعيساتا ديالو ديينغ حول إيكواس والاتحاد الأفريقي.",
       hubId: "west-africa",
       hubs: ["west-africa"],
       themes: ["participation", "security"],
@@ -1678,6 +1725,10 @@ const ar: Copy = {
         attribution: "ندوة غرب أفريقيا · تشرين الثاني/نوفمبر 2026",
       },
       documents: [
+        {
+          label: "تقرير النشاط (PDF)",
+          href: "/documents/EU_YPS_West_Africa_Webinar_Activity_Report_20_Nov_2026.pdf",
+        },
         {
           label: "المذكرة المفاهيمية (PDF)",
           href: "/documents/EU_YPS_West_Africa_Webinar_Concept_Note_20_Nov_2026.pdf",
@@ -2207,6 +2258,15 @@ const ar: Copy = {
       fileHref: "/documents/Schuman_Forum_Youth_Track_Flash_Communique_17_18_Nov_2026.pdf",
     },
     {
+      id: "schuman-forum-youth-track-final-report",
+      kind: "brief",
+      title: "مسار شباب منتدى شومان — التقرير النهائي",
+      summary:
+        "التقرير النهائي لمسار الشباب في منتدى شومان للأمن والدفاع 2026 (بروكسل، 17–18 تشرين الثاني/نوفمبر 2026)، كتبه بناة السلام الشباب المشاركون.",
+      body: "التقرير النهائي لمسار الشباب في منتدى شومان للأمن والدفاع 2026، أُنجز في 11 كانون الأول/ديسمبر 2026 من بناة السلام الشباب الذين شاركوا. بتمويل مشترك من الاتحاد الأوروبي. يذكر التقرير أن النقاش واستقلال الحكم شُجّعا، فالآراء فيه هي آراء المشاركين وقد لا تعكس آراء الاتحاد الأوروبي.\n\nيغطي اجتماعات 17–18 تشرين الثاني/نوفمبر في مقر دائرة العمل الخارجي الأوروبي في بروكسل — بما في ذلك المديرية العامة للشرق الأوسط وشمال أفريقيا، والمديرية العامة للتعليم والثقافة، والمديرية العامة للشراكات الدولية، والمكاتب الجغرافية للدائرة، والأمين العام للدائرة، ومجلس الشباب النيجيري، وصندوق الأمم المتحدة الإنمائي، ومفوضية حقوق الإنسان — والأولويات التي حملها المشاركون من أفغانستان وفلسطين وسوريا والبلقان الغربي وأوكرانيا وأمريكا اللاتينية والكاريبي.\n\nيتضمن خطوات المتابعة (مكاتب الدائرة، وقمة الاتحاد الأوروبي–سيلاك، ويوم الحوار حول سوريا، وفرقة عمل خطة عمل الشباب الثانية للاتحاد الأوروبي)، ودروسًا حول المشاركة الهادفة، والبرنامج النهائي. لم تتمكن زميلة من أوغندا من الحصول على تأشيرة للحضور شخصيًا.\n\nنزّلوا ملف PDF للتقرير الكامل.\n\nراسلوا euypsnet@gmail.com إن احتجتم صيغة ميسّرة.",
+      fileHref: "/documents/Schuman_Forum_Youth_Track_Final_Report_17_18_Nov_2026.pdf",
+    },
+    {
       id: "schuman-forum-youth-track-final-programme",
       kind: "brief",
       title: "مسار شباب منتدى شومان — البرنامج النهائي",
@@ -2223,6 +2283,15 @@ const ar: Copy = {
         "مذكرة مفاهيمية لندوة مركز غرب أفريقيا حول إزالة الغموض عن أجندة الشباب والسلام والأمن (20 تشرين الثاني/نوفمبر 2026).",
       body: "مذكرة مفاهيمية لندوة شبكة الاتحاد الأوروبي للشباب والسلام والأمن في غرب أفريقيا «إزالة الغموض عن أجندة الشباب والسلام والأمن في غرب أفريقيا: الأساسيات والأطر والديناميات الإقليمية» (20 تشرين الثاني/نوفمبر 2026، 18:00–19:30 بتوقيت غرينيتش، عبر الإنترنت).\n\nتغطي الخلفية والمبررات، والتأسيس على قرارات مجلس الأمن 2250/2419/2535 والركائز الخمس، وتفكيك الأساطير حول الشباب، ورسم خريطة الفاعلين الشباب، والتآزر المؤسسي مع إيكواس والاتحاد الأفريقي، والنتائج المتوقعة بما في ذلك دليل إقليمي للفاعلين الشباب وموجز سياسات.\n\nنزّلوا ملف PDF للمذكرة الكاملة.\n\nراسلوا euypsnet@gmail.com إن احتجتم صيغة ميسّرة.",
       fileHref: "/documents/EU_YPS_West_Africa_Webinar_Concept_Note_20_Nov_2026.pdf",
+    },
+    {
+      id: "west-africa-webinar-activity-report",
+      kind: "brief",
+      title: "ندوة غرب أفريقيا — تقرير النشاط",
+      summary:
+        "تقرير نشاط ندوة مركز غرب أفريقيا حول أساسيات أجندة الشباب والسلام والأمن (20 تشرين الثاني/نوفمبر 2026)، بمشاركة 42 شخصًا.",
+      body: "تقرير نشاط ندوة شبكة الشباب والسلام والأمن للاتحاد الأوروبي في غرب أفريقيا حول أساسيات الأجندة (20 تشرين الثاني/نوفمبر 2026، عبر الإنترنت).\n\nأدارها فريدريك إيرام أبانا (منسق الشبكة في غانا). افتتاح باتريشيا ز. غاي وروك كوژلي. عروض من و. هـ. كوبينا حول قراري مجلس الأمن 2250 و1325 والركائز الخمس، وعباس عمر ثولا حول رسم خريطة الشباب في غرب أفريقيا، وواكياتو كوبري حول الأساطير والحقائق عن الشباب كمرتكبين مقابل بناة سلام، وعيساتا ديالو ديينغ حول دور إيكواس والاتحاد الأفريقي.\n\nيسجّل التقرير 42 مشاركًا من أنحاء العالم، وجلسة أسئلة وأجوبة، ودعوة مشتركة للانتقال من الاستشارة إلى قيادة مشتركة للشباب، وتمويل خطط العمل الوطنية، والإبقاء على التضامن العابر للحدود بين بناة السلام الشباب.\n\nنزّلوا ملف PDF للتقرير الكامل.\n\nراسلوا euypsnet@gmail.com إن احتجتم صيغة ميسّرة.",
+      fileHref: "/documents/EU_YPS_West_Africa_Webinar_Activity_Report_20_Nov_2026.pdf",
     },
     {
       id: "west-africa-webinar-agenda",
@@ -2313,6 +2382,15 @@ const ar: Copy = {
         "مذكرة مفاهيمية للمؤتمر الهجين حول معادن النزاع (بروكسل وعبر الإنترنت، 10 و12 تشرين الثاني/نوفمبر 2026).",
       body: "مذكرة مفاهيمية لمؤتمر مرتبط بشبكة الاتحاد الأوروبي للشباب والسلام والأمن حول معادن النزاع وحوكمة المعادن المستجيبة للشباب.\n\nتغطي خلفية التعدين الحرفي وسلاسل التوريد المرتبطة بالنزاع في وسط أفريقيا، ولائحة الاتحاد الأوروبي لمعادن النزاع (2017/821) والمواد الخام الحرجة، وجلسة استماع شبابية مغلقة (10 تشرين الثاني/نوفمبر)، والجلسة العامة للحلول (12 تشرين الثاني/نوفمبر، 15:30–17:00).\n\nنزّلوا ملف PDF للمذكرة الكاملة.\n\nراسلوا euypsnet@gmail.com إن احتجتم صيغة ميسّرة.",
       fileHref: "/documents/Conflict_Minerals_Conference_Concept_Note_12_Nov_2026.pdf",
+    },
+    {
+      id: "conflict-minerals-final-report",
+      kind: "brief",
+      title: "مؤتمر معادن النزاع — التقرير النهائي",
+      summary:
+        "التقرير النهائي للفعالية من جزأين حول معادن النزاع والأمن الإنساني والتوريد المسؤول (10 و12 تشرين الثاني/نوفمبر 2026).",
+      body: "تقرير الفعالية من جزأين: جلسة استماع مغلقة في 10 تشرين الثاني/نوفمبر 2026 وجلسة هجينة مفتوحة في 12 تشرين الثاني/نوفمبر 2026 (بروكسل وعبر الإنترنت).\n\nيغطي شهادات المشاركين من وسط أفريقيا حول التعدين الحرفي، والأثر على الشباب والأطفال، والمخاطر التي تواجه النساء والفتيات، وضعف المساءلة عند الإبلاغ عن الانتهاكات، وتدفقات المعادن عبر الحدود. تضع الجلسة المفتوحة هذه الشهادات إلى جانب صورة سياسات الاتحاد الأوروبي، بما في ذلك لائحة معادن النزاع والعناية الواجبة لاستدامة الشركات وقانون المواد الخام الحرجة، والفجوة بين المعايير وما تعيشه المجتمعات.\n\nسبع توصيات موجّهة إلى الاتحاد الأوروبي والحكومات المعنية: عناية واجبة أقوى، وتدقيق أقرب في التجارة عبر الحدود، واستخدام أوسع للأدوات الدبلوماسية، ودعم المجتمع المدني المحلي، والشباب كشركاء، وضمانات للنساء والفتيات، وحصة محلية حقيقية من منافع الاستخراج.\n\nيعرض التقرير شهادات الجلسة كما رواها المشاركون. وفي الادعاءات العابرة للحدود يذكر أنها لم تُتحقق منها بشكل مستقل.\n\nنزّلوا ملف PDF للتقرير الكامل.\n\nراسلوا euypsnet@gmail.com إن احتجتم صيغة ميسّرة.",
+      fileHref: "/documents/Conflict_Minerals_Conference_Final_Report_10_12_Nov_2026.pdf",
     },
     {
       id: "conflict-minerals-program",
