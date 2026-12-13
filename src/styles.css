@@ -1555,11 +1555,28 @@ html[dir="rtl"] .rtl-flip {
   border: 1px solid var(--color-line);
 }
 
+.activity-chapter-photos {
+  display: grid;
+  gap: 0.65rem;
+}
+
 .activity-chapter-image {
   display: block;
   width: 100%;
-  aspect-ratio: 3 / 2;
-  object-fit: cover;
+  height: auto;
+}
+
+.activity-chapter-figure.is-portrait {
+  width: min(100%, 20rem);
+  margin-inline: auto;
+}
+
+.activity-chapter-caption {
+  margin: 0;
+  padding: 0.45rem 0.75rem 0.6rem;
+  font-size: 0.78rem;
+  line-height: 1.35;
+  color: var(--color-muted);
 }
 
 .activity-chapter-video {

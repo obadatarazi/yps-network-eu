@@ -42,6 +42,8 @@ export type Activity = {
   themes: ActivityTheme[];
   format: ActivityFormat;
   image?: { src: string; alt: string };
+  /** Photos for the activity chapter. `frame: "portrait"` keeps a person shot from stretching full width. */
+  images?: { src: string; alt: string; caption?: string; frame?: "portrait" | "wide" }[];
   video?: { src: string; title: string };
   quote?: { text: string; attribution?: string };
 };
@@ -515,13 +517,33 @@ const en: Copy = {
       title: "EU CoP26 — Peace Mediation in the Age of Power Politics",
       dateISO: "2026-10-20",
       when: "20–21 October 2026",
-      where: "Brussels, Belgium · Bertin Cituli, EU CoP26 Youth Advisor",
+      where: "SQUARE Brussels Convention Centre · Bertin Cituli, Regional Administrator for Central Africa",
       summary:
-        "Final participation report from Bertin Cituli (EU YPS Network Regional Administrator for Central Africa) at the European Union Community of Practice 26 — calling on decision-makers to treat young people as partners who co-create solutions, not only as beneficiaries.",
+        "The EU YPS Network was represented by Bertin Cituli, Regional Administrator for Central Africa and EU CoP26 Youth Advisor, at the European Union Community of Practice on Peace Mediation, held at SQUARE Brussels Convention Centre on 20–21 October 2026. His participation report calls on decision-makers to treat young people as partners who co-create solutions, not only as beneficiaries.",
       hubId: "central-africa",
       hubs: ["central-africa", "europe"],
       themes: ["mediation", "participation"],
       format: "conference",
+      images: [
+        {
+          src: "/images/activities/cop26-square-group.webp",
+          alt: "Bertin Cituli with other participants in front of the SQUARE Brussels Convention Centre screen during the EU Community of Practice on Peace Mediation, October 2026.",
+          caption: "SQUARE Brussels Convention Centre, 20–21 October 2026",
+          frame: "wide",
+        },
+        {
+          src: "/images/activities/cop26-bertin-cituli.webp",
+          alt: "Bertin Cituli seated at the EU Community of Practice on Peace Mediation in Brussels, with his nameplate in front of him.",
+          caption: "Bertin Cituli, Regional Administrator for Central Africa",
+          frame: "portrait",
+        },
+        {
+          src: "/images/activities/cop26-plenary.webp",
+          alt: "Plenary room at the EU Community of Practice on Peace Mediation in Brussels, with the welcome screen.",
+          caption: "Welcome session, EU Community of Practice on Peace Mediation",
+          frame: "wide",
+        },
+      ],
       quote: {
         text: "Young people must be partners who co-create solutions — not only beneficiaries of decisions made elsewhere.",
         attribution: "Bertin Cituli · EU CoP26",
@@ -1628,13 +1650,33 @@ const ar: Copy = {
       title: "منتدى ممارسة الاتحاد الأوروبي 26 — الوساطة في السلام في عصر سياسات القوة",
       dateISO: "2026-10-20",
       when: "20–21 تشرين الأول/أكتوبر 2026",
-      where: "بروكسل، بلجيكا · بيرتين سيتولي، مستشار شبابي لـ EU CoP26",
+      where: "مركز مؤتمرات سكوير، بروكسل · بيرتين سيتولي، المسؤول الإقليمي لوسط أفريقيا",
       summary:
-        "تقرير المشاركة النهائي لبيرتين سيتولي (المسؤول الإقليمي لشبكة الاتحاد الأوروبي للشباب والسلام والأمن في وسط أفريقيا) في مجتمع ممارسة الاتحاد الأوروبي 26 — ويدعو صنّاع القرار إلى معاملة الشباب كشركاء يشاركون في صياغة الحلول، لا كمستفيدين فحسب.",
+        "مثّل بيرتين سيتولي، المسؤول الإقليمي لوسط أفريقيا والمستشار الشبابي في EU CoP26، شبكة الاتحاد الأوروبي للشباب والسلام والأمن في مجتمع ممارسة الاتحاد الأوروبي للوساطة في السلام، الذي عُقد في مركز مؤتمرات سكوير ببروكسل يومي 20–21 تشرين الأول/أكتوبر 2026. ويدعو تقرير مشاركته صنّاع القرار إلى معاملة الشباب كشركاء يشاركون في صياغة الحلول، لا كمستفيدين فحسب.",
       hubId: "central-africa",
       hubs: ["central-africa", "europe"],
       themes: ["mediation", "participation"],
       format: "conference",
+      images: [
+        {
+          src: "/images/activities/cop26-square-group.webp",
+          alt: "بيرتين سيتولي مع مشاركين آخرين أمام شاشة مركز مؤتمرات سكوير في بروكسل خلال مجتمع ممارسة الاتحاد الأوروبي للوساطة في السلام، تشرين الأول/أكتوبر 2026.",
+          caption: "مركز مؤتمرات سكوير في بروكسل، 20–21 تشرين الأول/أكتوبر 2026",
+          frame: "wide",
+        },
+        {
+          src: "/images/activities/cop26-bertin-cituli.webp",
+          alt: "بيرتين سيتولي جالسًا في مجتمع ممارسة الاتحاد الأوروبي للوساطة في السلام في بروكسل، ولوحة اسمه أمامه.",
+          caption: "بيرتين سيتولي، المسؤول الإقليمي لوسط أفريقيا",
+          frame: "portrait",
+        },
+        {
+          src: "/images/activities/cop26-plenary.webp",
+          alt: "قاعة الجلسة العامة لمجتمع ممارسة الاتحاد الأوروبي للوساطة في السلام في بروكسل، مع شاشة الترحيب.",
+          caption: "جلسة الترحيب، مجتمع ممارسة الاتحاد الأوروبي للوساطة في السلام",
+          frame: "wide",
+        },
+      ],
       quote: {
         text: "يجب أن يكون الشباب شركاء يشاركون في صياغة الحلول — لا مستفيدين فقط من قرارات تُتخذ في مكان آخر.",
         attribution: "بيرتين سيتولي · EU CoP26",

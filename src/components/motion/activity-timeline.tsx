@@ -88,9 +88,29 @@ function Tags({
 }
 
 function ChapterMedia({ event }: { event: Activity }) {
-  if (!event.video && !event.quote) return null;
+  const photos = event.images ?? [];
+  if (!event.video && !event.quote && photos.length === 0) return null;
   return (
     <div className="activity-chapter-media">
+      {photos.length > 0 ? (
+        <div className="activity-chapter-photos">
+          {photos.map((photo) => (
+            <figure
+              key={photo.src}
+              className={`activity-chapter-figure${photo.frame === "portrait" ? " is-portrait" : ""}`}
+            >
+              <img
+                className="activity-chapter-image"
+                src={photo.src}
+                alt={photo.alt}
+                loading="lazy"
+                decoding="async"
+              />
+              {photo.caption ? <figcaption className="activity-chapter-caption">{photo.caption}</figcaption> : null}
+            </figure>
+          ))}
+        </div>
+      ) : null}
       {event.video ? (
         <div className="activity-chapter-video">
           <video controls playsInline preload="metadata" title={event.video.title}>
