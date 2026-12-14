@@ -55,7 +55,7 @@ test("a configured WhatsApp link is included in the confirmation", () => {
   }
 });
 
-test("eastern and southern Africa says the WhatsApp group is coming soon", () => {
+test("eastern and southern Africa no longer says the WhatsApp group is coming soon", () => {
   const checked = validateJoin(
     { ...base, region: "eastern-southern-africa" },
     { captchaRequired: false },
@@ -63,7 +63,9 @@ test("eastern and southern Africa says the WhatsApp group is coming soon", () =>
   assert.equal(checked.ok, true);
   if (!checked.ok) return;
   const mail = buildVisitorMail(checked.submission);
-  assert.match(mail.text, /Eastern and Southern Africa is coming soon/);
+  assert.match(mail.text, /Eastern and Southern Africa/);
+  assert.doesNotMatch(mail.text, /coming soon/);
+  assert.match(mail.text, /regional team will email you the WhatsApp group link/);
   assert.equal(checked.submission.whatsappUrl, null);
 });
 

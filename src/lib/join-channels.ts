@@ -38,7 +38,6 @@ export const JOIN_CHANNELS: Record<
     en: "Eastern and Southern Africa",
     ar: "شرق أفريقيا والجنوب الأفريقي",
     whatsapp: "",
-    comingSoon: true,
   },
   "latin-america": {
     en: "Latin America and the Caribbean",
