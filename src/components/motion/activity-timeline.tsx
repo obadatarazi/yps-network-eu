@@ -6,9 +6,10 @@ import {
   type CSSProperties,
   type ReactNode,
 } from "react";
+import { createPortal } from "react-dom";
 import { Link } from "@tanstack/react-router";
-import { ChevronLeft, ChevronRight, FileText, LayoutList, MapPin, Clapperboard } from "lucide-react";
-import type { Activity, Copy, HubId, Lang } from "@/lib/copy";
+import { ChevronLeft, ChevronRight, FileText, LayoutList, MapPin, Clapperboard, Search } from "lucide-react";
+import type { Activity, ActivityFormat, ActivityTheme, Copy, HubId, Lang } from "@/lib/copy";
 import {
   activityHubIds,
   activityYear,
@@ -189,34 +190,46 @@ function HubPin({
 }
 
 export function ActivityTimeline({ c, lang, announce }: Props) {
-  const allItems = useMemo(() => documentedActivities(c), [c]);
+  // Newest first: the source is oldest-first with undated (TBC) items last, so reversing puts upcoming items on top.
+  const allItems = useMemo(() => documentedActivities(c).reverse(), [c]);
   const reduced = usePrefersReducedMotion();
   const rootRef = useRef<HTMLDivElement>(null);
   const navLockRef = useRef<{ index: number; until: number } | null>(null);
   const [active, setActive] = useState(0);
   const [chapterProgress, setChapterProgress] = useState(0);
-  const [view, setView] = useState<ViewMode>("cinematic");
+  // List view is the default everywhere; the cinematic journey is opt-in and remembered.
+  const [view, setView] = useState<ViewMode>("compact");
   const [regionFilter, setRegionFilter] = useState<"all" | HubId>("all");
   const [yearFilter, setYearFilter] = useState<"all" | string>("all");
+  const [formatFilter, setFormatFilter] = useState<"all" | ActivityFormat>("all");
+  const [themeFilter, setThemeFilter] = useState<"all" | ActivityTheme>("all");
+  const [query, setQuery] = useState("");
+  const [filtersOpen, setFiltersOpen] = useState(false);
+
+  useEffect(() => {
+    if (!filtersOpen) return;
+    function onEsc(event: KeyboardEvent) {
+      if (event.key === "Escape") setFiltersOpen(false);
+    }
+    window.addEventListener("keydown", onEsc);
+    return () => window.removeEventListener("keydown", onEsc);
+  }, [filtersOpen]);
 
   useEffect(() => {
     try {
       const saved = localStorage.getItem(VIEW_KEY);
-      if (saved === "compact" || saved === "cinematic") {
-        setView(saved);
-        return;
-      }
+      if (saved === "compact" || saved === "cinematic") setView(saved);
     } catch {
       /* private mode */
     }
-    if (window.matchMedia("(max-width: 639px)").matches) setView("compact");
   }, []);
 
   const years = useMemo(
     () =>
       Array.from(new Set(allItems.map((item) => activityYear(item.dateISO))))
         .filter((year) => year !== "TBC")
-        .sort(),
+        .sort()
+        .reverse(),
     [allItems],
   );
 
@@ -228,13 +241,33 @@ export function ActivityTimeline({ c, lang, announce }: Props) {
     return c.hubs.filter((hub) => ids.has(hub.id));
   }, [allItems, c.hubs]);
 
+  const formats = useMemo(
+    () => (Object.keys(c.formatLabel) as ActivityFormat[]).filter((f) => allItems.some((i) => i.format === f)),
+    [allItems, c.formatLabel],
+  );
+
+  const themes = useMemo(
+    () => (Object.keys(c.themeLabel) as ActivityTheme[]).filter((t) => allItems.some((i) => i.themes.includes(t))),
+    [allItems, c.themeLabel],
+  );
+
+  const needle = query.trim().toLowerCase();
+  const filtersActive =
+    regionFilter !== "all" || yearFilter !== "all" || formatFilter !== "all" || themeFilter !== "all" || needle !== "";
+
   const items = useMemo(() => {
     return allItems.filter((item) => {
       if (yearFilter !== "all" && activityYear(item.dateISO) !== yearFilter) return false;
       if (regionFilter !== "all" && !activityHubIds(item).includes(regionFilter)) return false;
+      if (formatFilter !== "all" && item.format !== formatFilter) return false;
+      if (themeFilter !== "all" && !item.themes.includes(themeFilter)) return false;
+      if (needle) {
+        const haystack = `${item.title} ${item.where} ${item.summary}`.toLowerCase();
+        if (!haystack.includes(needle)) return false;
+      }
       return true;
     });
-  }, [allItems, regionFilter, yearFilter]);
+  }, [allItems, regionFilter, yearFilter, formatFilter, themeFilter, needle]);
 
   const total = items.length;
   const activeSafe = Math.min(active, Math.max(0, total - 1));
@@ -242,7 +275,7 @@ export function ActivityTimeline({ c, lang, announce }: Props) {
 
   useEffect(() => {
     setActive(0);
-  }, [regionFilter, yearFilter, view]);
+  }, [regionFilter, yearFilter, formatFilter, themeFilter, needle, view]);
 
   useEffect(() => {
     const hash = window.location.hash.replace(/^#/, "");
@@ -407,6 +440,11 @@ export function ActivityTimeline({ c, lang, announce }: Props) {
             <span className="activity-journey-now-title">{activeItem?.title ?? "—"}</span>
           </p>
           <div className="activity-journey-toolbar">
+            <button type="button" className="activity-drawer-open" onClick={() => setFiltersOpen(true)}>
+              <Search aria-hidden="true" className="size-3.5" />
+              {c.timelineFilters}
+              {filtersActive ? <span className="activity-filters-active-dot" aria-hidden="true" /> : null}
+            </button>
             <div className="activity-view-toggle" role="group" aria-label={c.timelineViewMode}>
               <button
                 type="button"
@@ -435,13 +473,81 @@ export function ActivityTimeline({ c, lang, announce }: Props) {
           </div>
         </div>
 
-        <details className="activity-journey-filters">
-          <summary className="activity-filters-summary">
-            {c.timelineFilters}
-            {regionFilter !== "all" || yearFilter !== "all" ? (
-              <span className="activity-filters-active-dot" aria-hidden="true" />
-            ) : null}
-          </summary>
+        {filtersOpen && typeof document !== "undefined"
+          ? createPortal(
+        <div className="activity-drawer-layer">
+          <button
+            type="button"
+            className="activity-drawer-backdrop"
+            aria-label={c.timelineClose}
+            tabIndex={-1}
+            onClick={() => setFiltersOpen(false)}
+          />
+          <aside className="activity-drawer" aria-label={c.timelineFilters}>
+            <div className="activity-drawer-head">
+              <h2 className="activity-drawer-title">{c.timelineFilters}</h2>
+              <button type="button" className="activity-drawer-close" onClick={() => setFiltersOpen(false)}>
+                {c.timelineClose}
+              </button>
+            </div>
+          <div className="activity-filter-group">
+            <label className="activity-filter-label" htmlFor="activity-search">
+              {c.timelineSearch}
+            </label>
+            <input
+              id="activity-search"
+              autoFocus
+              type="search"
+              className="activity-search-input"
+              value={query}
+              placeholder={c.timelineSearchPlaceholder}
+              onChange={(event) => setQuery(event.target.value)}
+            />
+          </div>
+          <div className="activity-filter-group" role="group" aria-label={c.timelineFilterFormat}>
+            <span className="activity-filter-label">{c.timelineFilterFormat}</span>
+            <div className="activity-filter-rail">
+              <button
+                type="button"
+                className={`activity-filter-chip${formatFilter === "all" ? " is-active" : ""}`}
+                onClick={() => setFormatFilter("all")}
+              >
+                {c.timelineFilterAll}
+              </button>
+              {formats.map((format) => (
+                <button
+                  key={format}
+                  type="button"
+                  className={`activity-filter-chip${formatFilter === format ? " is-active" : ""}`}
+                  onClick={() => setFormatFilter(format)}
+                >
+                  {c.formatLabel[format]}
+                </button>
+              ))}
+            </div>
+          </div>
+          <div className="activity-filter-group" role="group" aria-label={c.timelineFilterTheme}>
+            <span className="activity-filter-label">{c.timelineFilterTheme}</span>
+            <div className="activity-filter-rail">
+              <button
+                type="button"
+                className={`activity-filter-chip${themeFilter === "all" ? " is-active" : ""}`}
+                onClick={() => setThemeFilter("all")}
+              >
+                {c.timelineFilterAll}
+              </button>
+              {themes.map((theme) => (
+                <button
+                  key={theme}
+                  type="button"
+                  className={`activity-filter-chip${themeFilter === theme ? " is-active" : ""}`}
+                  onClick={() => setThemeFilter(theme)}
+                >
+                  {c.themeLabel[theme]}
+                </button>
+              ))}
+            </div>
+          </div>
           <div className="activity-filter-group" role="group" aria-label={c.timelineFilterYear}>
             <span className="activity-filter-label">{c.timelineFilterYear}</span>
             <div className="activity-filter-rail">
@@ -486,7 +592,11 @@ export function ActivityTimeline({ c, lang, announce }: Props) {
               ))}
             </div>
           </div>
-        </details>
+          </aside>
+        </div>,
+              document.body,
+            )
+          : null}
 
         {view === "cinematic" ? (
           <>
@@ -550,33 +660,43 @@ export function ActivityTimeline({ c, lang, announce }: Props) {
       ) : view === "compact" ? (
         <ol className="activity-compact-list">
           {items.map((event, index) => {
-            const year = activityYear(event.dateISO);
-            const prevYear = index > 0 ? activityYear(items[index - 1]!.dateISO) : null;
             const parts = dateParts(event.dateISO, lang);
             const hub = event.hubId;
+            const cover = event.images?.[0];
             const compactDate = parts.tbc
               ? parts.day
               : `${parts.day} ${parts.month} ${parts.year}`.trim();
             return (
               <li key={event.id}>
-                {year !== prevYear && year !== "TBC" ? renderYearBreak(year, `y-${year}`) : null}
                 <article
                   id={event.id}
                   data-chapter
                   className={`activity-compact-card${index === activeSafe ? " is-active" : ""}`}
                 >
-                  <button type="button" className="activity-compact-hit" onClick={() => setActive(index)}>
+                  <div className="activity-compact-cover">
+                    {cover ? (
+                      <img src={cover.src} alt={cover.alt} loading="lazy" decoding="async" />
+                    ) : (
+                      <span className="activity-compact-cover-placeholder" dir="ltr" aria-hidden="true">
+                        {compactDate}
+                      </span>
+                    )}
+                  </div>
+                  <div className="activity-compact-body">
                     <span className="activity-compact-date" dir="ltr">
                       {compactDate}
                     </span>
                     <h3 className="activity-compact-title">{event.title}</h3>
-                  </button>
-                  <Tags event={event} c={c} />
-                  <p className="activity-chapter-where">{event.where}</p>
-                  <p className="activity-chapter-summary">{event.summary}</p>
-                  <ChapterMedia event={event} />
-                  {hub ? <HubPin hub={hub} c={c} lang={lang} /> : null}
-                  <Docs event={event} c={c} announce={announce} />
+                    <Tags event={event} c={c} />
+                    <p className="activity-chapter-where">{event.where}</p>
+                    <details className="activity-compact-more">
+                      <summary>{c.timelineReadMore}</summary>
+                      <p className="activity-chapter-summary">{event.summary}</p>
+                      <ChapterMedia event={event} />
+                      {hub ? <HubPin hub={hub} c={c} lang={lang} /> : null}
+                      <Docs event={event} c={c} announce={announce} />
+                    </details>
+                  </div>
                 </article>
               </li>
             );
@@ -691,6 +811,18 @@ export function ActivityTimeline({ c, lang, announce }: Props) {
       )}
 
       <p className="activity-timeline-closing">{c.timelineClosing}</p>
+
+      <button
+        type="button"
+        className="activity-float-filter"
+        onClick={() => {
+          setFiltersOpen(true);
+          trackEvent("activity-float-filter", {});
+        }}
+      >
+        <Search aria-hidden="true" className="size-4" />
+        {c.timelineJumpFilters}
+      </button>
     </div>
   );
 }

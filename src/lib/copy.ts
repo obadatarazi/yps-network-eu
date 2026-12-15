@@ -120,6 +120,13 @@ export type Copy = {
   timelineCompact: string;
   timelineFilterRegion: string;
   timelineFilterYear: string;
+  timelineFilterFormat: string;
+  timelineFilterTheme: string;
+  timelineSearch: string;
+  timelineSearchPlaceholder: string;
+  timelineReadMore: string;
+  timelineJumpFilters: string;
+  timelineClose: string;
   timelineFilterAll: string;
   timelineFilters: string;
   timelineEmptyFilter: string;
@@ -310,7 +317,7 @@ const en: Copy = {
   hubsHint: "Horizontal tabs. Use Left and Right arrow keys to move.",
   timelineTitle: "Our documented journey",
   timelineIntro:
-    "Scroll through each chapter — from the first recorded activity to the latest. Pause on a moment, then open the photos, the video, or the PDFs.",
+    "Browse our activities from the most recent to the first. Filter by type, theme, region or year, or search, then open a card for its photos, video and PDFs.",
   timelineClosing: "The journey continues as new reports are published.",
   timelinePrev: "Previous chapter",
   timelineNext: "Next chapter",
@@ -319,6 +326,13 @@ const en: Copy = {
   timelineCompact: "Compact list",
   timelineFilterRegion: "Region",
   timelineFilterYear: "Year",
+  timelineFilterFormat: "Type",
+  timelineFilterTheme: "Theme",
+  timelineSearch: "Search activities",
+  timelineSearchPlaceholder: "Title, place or topic",
+  timelineReadMore: "Read more",
+  timelineJumpFilters: "Search & filter",
+  timelineClose: "Close",
   timelineFilterAll: "All",
   timelineFilters: "Filters",
   timelineEmptyFilter: "No documented activities match these filters.",
@@ -1500,6 +1514,13 @@ const ar: Copy = {
   timelineViewMode: "عرض الرحلة",
   timelineCinematic: "سينمائي",
   timelineCompact: "قائمة مختصرة",
+  timelineFilterFormat: "النوع",
+  timelineFilterTheme: "الموضوع",
+  timelineSearch: "ابحث في الأنشطة",
+  timelineSearchPlaceholder: "العنوان أو المكان أو الموضوع",
+  timelineReadMore: "اقرأ المزيد",
+  timelineJumpFilters: "بحث وتصفية",
+  timelineClose: "إغلاق",
   timelineFilterRegion: "الإقليم",
   timelineFilterYear: "السنة",
   timelineFilterAll: "الكل",
