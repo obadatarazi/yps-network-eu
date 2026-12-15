@@ -6,7 +6,6 @@ import {
   type CSSProperties,
   type ReactNode,
 } from "react";
-import { createPortal } from "react-dom";
 import { Link } from "@tanstack/react-router";
 import { ChevronLeft, ChevronRight, FileText, LayoutList, MapPin, Clapperboard, Search } from "lucide-react";
 import type { Activity, ActivityFormat, ActivityTheme, Copy, HubId, Lang } from "@/lib/copy";
@@ -251,6 +250,14 @@ export function ActivityTimeline({ c, lang, announce }: Props) {
     [allItems, c.themeLabel],
   );
 
+  function clearFilters() {
+    setFormatFilter("all");
+    setThemeFilter("all");
+    setYearFilter("all");
+    setRegionFilter("all");
+    setQuery("");
+  }
+
   const needle = query.trim().toLowerCase();
   const filtersActive =
     regionFilter !== "all" || yearFilter !== "all" || formatFilter !== "all" || themeFilter !== "all" || needle !== "";
@@ -376,7 +383,8 @@ export function ActivityTimeline({ c, lang, announce }: Props) {
     if (!node) return;
 
     const chrome = rootRef.current?.querySelector<HTMLElement>(".activity-journey-chrome");
-    const offset = (chrome?.getBoundingClientRect().height ?? 96) + 24;
+    const laptop = window.matchMedia("(min-width: 1024px)").matches;
+    const offset = laptop ? 96 : (chrome?.getBoundingClientRect().height ?? 96) + 24;
     const top = node.getBoundingClientRect().top + window.scrollY - offset;
     window.scrollTo({
       top: Math.max(0, top),
@@ -432,8 +440,21 @@ export function ActivityTimeline({ c, lang, announce }: Props) {
   }
 
   return (
-    <div ref={rootRef} className={`activity-journey is-${view}`}>
+    <div ref={rootRef} className={`activity-journey is-${view}${filtersOpen ? " is-filters-open" : ""}`}>
+      <button
+        type="button"
+        className="activity-drawer-backdrop"
+        aria-label={c.timelineClose}
+        tabIndex={-1}
+        onClick={() => setFiltersOpen(false)}
+      />
       <div className="activity-journey-chrome">
+        <div className="activity-drawer-head">
+          <h2 className="activity-drawer-title">{c.timelineFilters}</h2>
+          <button type="button" className="activity-drawer-close" onClick={() => setFiltersOpen(false)}>
+            {c.timelineClose}
+          </button>
+        </div>
         <div className="activity-journey-chrome-top">
           <p className="activity-journey-now" aria-live="polite">
             <span className="activity-journey-now-label">{c.showing}</span>
@@ -473,30 +494,13 @@ export function ActivityTimeline({ c, lang, announce }: Props) {
           </div>
         </div>
 
-        {filtersOpen && typeof document !== "undefined"
-          ? createPortal(
-        <div className="activity-drawer-layer">
-          <button
-            type="button"
-            className="activity-drawer-backdrop"
-            aria-label={c.timelineClose}
-            tabIndex={-1}
-            onClick={() => setFiltersOpen(false)}
-          />
-          <aside className="activity-drawer" aria-label={c.timelineFilters}>
-            <div className="activity-drawer-head">
-              <h2 className="activity-drawer-title">{c.timelineFilters}</h2>
-              <button type="button" className="activity-drawer-close" onClick={() => setFiltersOpen(false)}>
-                {c.timelineClose}
-              </button>
-            </div>
+        <div className="activity-side-filters">
           <div className="activity-filter-group">
             <label className="activity-filter-label" htmlFor="activity-search">
               {c.timelineSearch}
             </label>
             <input
               id="activity-search"
-              autoFocus
               type="search"
               className="activity-search-input"
               value={query}
@@ -504,99 +508,92 @@ export function ActivityTimeline({ c, lang, announce }: Props) {
               onChange={(event) => setQuery(event.target.value)}
             />
           </div>
-          <div className="activity-filter-group" role="group" aria-label={c.timelineFilterFormat}>
-            <span className="activity-filter-label">{c.timelineFilterFormat}</span>
-            <div className="activity-filter-rail">
-              <button
-                type="button"
-                className={`activity-filter-chip${formatFilter === "all" ? " is-active" : ""}`}
-                onClick={() => setFormatFilter("all")}
-              >
-                {c.timelineFilterAll}
-              </button>
+          <div className="activity-filter-group">
+            <label className="activity-filter-label" htmlFor="activity-filter-format">
+              {c.timelineFilterFormat}
+            </label>
+            <select
+              id="activity-filter-format"
+              className="activity-select"
+              value={formatFilter}
+              onChange={(event) => setFormatFilter(event.target.value as "all" | ActivityFormat)}
+            >
+              <option value="all">{c.timelineFilterAll}</option>
               {formats.map((format) => (
-                <button
-                  key={format}
-                  type="button"
-                  className={`activity-filter-chip${formatFilter === format ? " is-active" : ""}`}
-                  onClick={() => setFormatFilter(format)}
-                >
+                <option key={format} value={format}>
                   {c.formatLabel[format]}
-                </button>
+                </option>
               ))}
-            </div>
+            </select>
           </div>
-          <div className="activity-filter-group" role="group" aria-label={c.timelineFilterTheme}>
-            <span className="activity-filter-label">{c.timelineFilterTheme}</span>
-            <div className="activity-filter-rail">
-              <button
-                type="button"
-                className={`activity-filter-chip${themeFilter === "all" ? " is-active" : ""}`}
-                onClick={() => setThemeFilter("all")}
-              >
-                {c.timelineFilterAll}
-              </button>
+          <div className="activity-filter-group">
+            <label className="activity-filter-label" htmlFor="activity-filter-theme">
+              {c.timelineFilterTheme}
+            </label>
+            <select
+              id="activity-filter-theme"
+              className="activity-select"
+              value={themeFilter}
+              onChange={(event) => setThemeFilter(event.target.value as "all" | ActivityTheme)}
+            >
+              <option value="all">{c.timelineFilterAll}</option>
               {themes.map((theme) => (
-                <button
-                  key={theme}
-                  type="button"
-                  className={`activity-filter-chip${themeFilter === theme ? " is-active" : ""}`}
-                  onClick={() => setThemeFilter(theme)}
-                >
+                <option key={theme} value={theme}>
                   {c.themeLabel[theme]}
-                </button>
+                </option>
               ))}
-            </div>
+            </select>
           </div>
-          <div className="activity-filter-group" role="group" aria-label={c.timelineFilterYear}>
-            <span className="activity-filter-label">{c.timelineFilterYear}</span>
-            <div className="activity-filter-rail">
-              <button
-                type="button"
-                className={`activity-filter-chip${yearFilter === "all" ? " is-active" : ""}`}
-                onClick={() => setYearFilter("all")}
-              >
-                {c.timelineFilterAll}
-              </button>
+          <div className="activity-filter-group">
+            <label className="activity-filter-label" htmlFor="activity-filter-year">
+              {c.timelineFilterYear}
+            </label>
+            <select
+              id="activity-filter-year"
+              className="activity-select"
+              value={yearFilter}
+              onChange={(event) => setYearFilter(event.target.value)}
+            >
+              <option value="all">{c.timelineFilterAll}</option>
               {years.map((year) => (
-                <button
-                  key={year}
-                  type="button"
-                  className={`activity-filter-chip${yearFilter === year ? " is-active" : ""}`}
-                  onClick={() => setYearFilter(year)}
-                >
+                <option key={year} value={year}>
                   {year}
-                </button>
+                </option>
               ))}
-            </div>
+            </select>
           </div>
-          <div className="activity-filter-group" role="group" aria-label={c.timelineFilterRegion}>
-            <span className="activity-filter-label">{c.timelineFilterRegion}</span>
-            <div className="activity-filter-rail">
-              <button
-                type="button"
-                className={`activity-filter-chip${regionFilter === "all" ? " is-active" : ""}`}
-                onClick={() => setRegionFilter("all")}
-              >
-                {c.timelineFilterAll}
-              </button>
+          <div className="activity-filter-group">
+            <label className="activity-filter-label" htmlFor="activity-filter-region">
+              {c.timelineFilterRegion}
+            </label>
+            <select
+              id="activity-filter-region"
+              className="activity-select"
+              value={regionFilter}
+              onChange={(event) => setRegionFilter(event.target.value as "all" | HubId)}
+            >
+              <option value="all">{c.timelineFilterAll}</option>
               {regions.map((hub) => (
-                <button
-                  key={hub.id}
-                  type="button"
-                  className={`activity-filter-chip${regionFilter === hub.id ? " is-active" : ""}`}
-                  onClick={() => setRegionFilter(hub.id)}
-                >
+                <option key={hub.id} value={hub.id}>
                   {hub.title}
-                </button>
+                </option>
               ))}
-            </div>
+            </select>
           </div>
-          </aside>
-        </div>,
-              document.body,
-            )
-          : null}
+          <div className="activity-filter-foot">
+            <p className="activity-filter-count" aria-live="polite">
+              <span className="tabular-nums" dir="ltr">
+                {total} / {allItems.length}
+              </span>{" "}
+              {c.timelineCountLabel}
+            </p>
+            {filtersActive ? (
+              <button type="button" className="activity-filter-clear" onClick={clearFilters}>
+                {c.timelineClearFilters}
+              </button>
+            ) : null}
+          </div>
+        </div>
 
         {view === "cinematic" ? (
           <>
@@ -655,10 +652,11 @@ export function ActivityTimeline({ c, lang, announce }: Props) {
         </div>
       </div>
 
+      <div className="activity-journey-main">
       {!total ? (
         <p className="activity-empty">{c.timelineEmptyFilter}</p>
       ) : view === "compact" ? (
-        <ol className="activity-compact-list">
+        <ol className={`activity-compact-list${items.length === 1 ? " is-single" : items.length === 2 ? " is-pair" : ""}`}>
           {items.map((event, index) => {
             const parts = dateParts(event.dateISO, lang);
             const hub = event.hubId;
@@ -811,12 +809,14 @@ export function ActivityTimeline({ c, lang, announce }: Props) {
       )}
 
       <p className="activity-timeline-closing">{c.timelineClosing}</p>
+      </div>
 
       <button
         type="button"
         className="activity-float-filter"
         onClick={() => {
           setFiltersOpen(true);
+          window.setTimeout(() => document.getElementById("activity-search")?.focus(), 60);
           trackEvent("activity-float-filter", {});
         }}
       >

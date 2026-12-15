@@ -127,6 +127,8 @@ export type Copy = {
   timelineReadMore: string;
   timelineJumpFilters: string;
   timelineClose: string;
+  timelineCountLabel: string;
+  timelineClearFilters: string;
   timelineFilterAll: string;
   timelineFilters: string;
   timelineEmptyFilter: string;
@@ -333,6 +335,8 @@ const en: Copy = {
   timelineReadMore: "Read more",
   timelineJumpFilters: "Search & filter",
   timelineClose: "Close",
+  timelineCountLabel: "activities shown",
+  timelineClearFilters: "Clear filters",
   timelineFilterAll: "All",
   timelineFilters: "Filters",
   timelineEmptyFilter: "No documented activities match these filters.",
@@ -1521,6 +1525,8 @@ const ar: Copy = {
   timelineReadMore: "اقرأ المزيد",
   timelineJumpFilters: "بحث وتصفية",
   timelineClose: "إغلاق",
+  timelineCountLabel: "نشاطًا معروضًا",
+  timelineClearFilters: "مسح المرشّحات",
   timelineFilterRegion: "الإقليم",
   timelineFilterYear: "السنة",
   timelineFilterAll: "الكل",
