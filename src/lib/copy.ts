@@ -19,7 +19,7 @@ export type HubId =
   | "lac"
   | "asia-me";
 export type ResourceKind = "brief" | "toolkit" | "training";
-export type ActivityFormat = "webinar" | "forum" | "conference" | "consultation";
+export type ActivityFormat = "webinar" | "forum" | "conference" | "consultation" | "action";
 export type ActivityTheme =
   | "information-integrity"
   | "security"
@@ -310,7 +310,7 @@ const en: Copy = {
   hubsHint: "Horizontal tabs. Use Left and Right arrow keys to move.",
   timelineTitle: "Our documented journey",
   timelineIntro:
-    "Scroll through each chapter — from the first recorded activity to the latest with a downloadable report. Pause on a moment, then open the PDFs.",
+    "Scroll through each chapter — from the first recorded activity to the latest. Pause on a moment, then open the photos, the video, or the PDFs.",
   timelineClosing: "The journey continues as new reports are published.",
   timelinePrev: "Previous chapter",
   timelineNext: "Next chapter",
@@ -330,6 +330,7 @@ const en: Copy = {
     forum: "Forum",
     conference: "Conference",
     consultation: "Consultation",
+    action: "Field action",
   },
   themeLabel: {
     "information-integrity": "Information integrity",
@@ -677,6 +678,55 @@ const en: Copy = {
           href: "/documents/Schuman_Forum_Consultation_2_Report.pdf",
         },
       ],
+    },
+    {
+      id: "goma-16-days-activism-2026",
+      title:
+        "16 Days of Activism Against Gender-Based Violence — WEC-CONGO and the EU YPS Network in Eastern DRC",
+      dateISO: "2026-12-03",
+      when: "3 December 2026",
+      where: "Goma, North Kivu, Democratic Republic of the Congo · WEC-CONGO with the EU YPS Network",
+      summary:
+        "On the 16 Days of Activism against Gender-Based Violence, Women for Equal Chances-Congo (WEC-CONGO), with the EU Youth, Peace and Security Network, brought together persons with disabilities and local partner organisations in Goma, North Kivu. Participants called for an end to gender-based violence affecting women and girls, including women and girls with disabilities and persons with albinism, who remain among the most affected. The action called for protection, inclusion, and equal access to justice, health services, and peace processes — leaving no one behind.",
+      hubId: "central-africa",
+      hubs: ["central-africa"],
+      themes: ["participation"],
+      format: "action",
+      images: [
+        {
+          src: "/images/activities/goma-16-days-hands.webp",
+          alt: "Members of WEC-CONGO and partners raise their hands in front of the 16 Days of Activism banner in Goma.",
+          caption: "Goma, 3 December 2026",
+          frame: "wide",
+        },
+        {
+          src: "/images/activities/goma-16-days-group.webp",
+          alt: "Participants in Goma, including a woman using a handcycle and people using crutches, stand with the campaign banners.",
+          caption: "Persons with disabilities and local partner organisations",
+          frame: "wide",
+        },
+        {
+          src: "/images/activities/goma-16-days-together.webp",
+          alt: "The group in Goma smiles together, with a woman in orange seated on a handcycle at the centre.",
+          caption: "WEC-CONGO and the EU YPS Network",
+          frame: "wide",
+        },
+        {
+          src: "/images/activities/goma-16-days-banner.webp",
+          alt: "A participant in a WEC-CONGO vest stands in front of the 16 Days of Activism banner in Goma.",
+          caption: "Women for Equal Chances-Congo",
+          frame: "wide",
+        },
+      ],
+      video: {
+        src: "/videos/wec-16-days-goma.mp4",
+        title: "16 Days of Activism in Goma, 3 December 2026",
+      },
+      quote: {
+        text: "No peace without inclusion. No equality without protection.",
+        attribution: "WEC-CONGO and the EU YPS Network · Goma, 3 December 2026",
+      },
+      documents: [],
     },
   ],
   focusTitle: "What we work on",
@@ -1443,7 +1493,7 @@ const ar: Copy = {
   hubsHint: "ألسنة أفقية. استخدم سهمي اليمين واليسار للتنقل.",
   timelineTitle: "رحلتنا الموثّقة",
   timelineIntro:
-    "تمرّروا عبر كل فصل — من أول نشاط مسجّل إلى أحدث فعالية يتوفر لها تقرير قابل للتنزيل. توقّفوا عند لحظة، ثم افتحوا ملفات PDF.",
+    "تمرّروا عبر كل فصل — من أول نشاط مسجّل إلى الأحدث. توقّفوا عند لحظة، ثم افتحوا الصور أو الفيديو أو ملفات PDF.",
   timelineClosing: "تستمر الرحلة مع نشر تقارير جديدة.",
   timelinePrev: "الفصل السابق",
   timelineNext: "الفصل التالي",
@@ -1463,6 +1513,7 @@ const ar: Copy = {
     forum: "منتدى",
     conference: "مؤتمر",
     consultation: "مشاورة",
+    action: "نشاط ميداني",
   },
   themeLabel: {
     "information-integrity": "نزاهة المعلومات",
@@ -1810,6 +1861,55 @@ const ar: Copy = {
           href: "/documents/Schuman_Forum_Consultation_2_Report.pdf",
         },
       ],
+    },
+    {
+      id: "goma-16-days-activism-2026",
+      title:
+        "16 يومًا من النشاط ضد العنف القائم على النوع الاجتماعي — WEC-CONGO وشبكة الاتحاد الأوروبي للشباب والسلام والأمن في شرق الكونغو",
+      dateISO: "2026-12-03",
+      when: "3 كانون الأول/ديسمبر 2026",
+      where: "غوما، كيفو الشمالية، جمهورية الكونغو الديمقراطية · WEC-CONGO مع شبكة الاتحاد الأوروبي للشباب والسلام والأمن",
+      summary:
+        "بمناسبة حملة 16 يومًا من النشاط ضد العنف القائم على النوع الاجتماعي، جمعت منظمة نساء من أجل فرص متساوية–الكونغو (WEC-CONGO)، مع شبكة الاتحاد الأوروبي للشباب والسلام والأمن، أشخاصًا من ذوي الإعاقة ومنظمات شريكة محلية في غوما، كيفو الشمالية. رفع المشاركون صوتًا واحدًا للمطالبة بإنهاء العنف القائم على النوع الاجتماعي الذي يطال النساء والفتيات، بمن فيهن النساء والفتيات ذوات الإعاقة والأشخاص ذوو المهق، وهم من بين الأكثر تضررًا. ودعا التحرك إلى الحماية والإدماج وتكافؤ الوصول إلى العدالة والخدمات الصحية وعمليات السلام — دون ترك أحد خلف الركب.",
+      hubId: "central-africa",
+      hubs: ["central-africa"],
+      themes: ["participation"],
+      format: "action",
+      images: [
+        {
+          src: "/images/activities/goma-16-days-hands.webp",
+          alt: "أعضاء WEC-CONGO والشركاء يرفعون أيديهم أمام لافتة حملة 16 يومًا من النشاط في غوما.",
+          caption: "غوما، 3 كانون الأول/ديسمبر 2026",
+          frame: "wide",
+        },
+        {
+          src: "/images/activities/goma-16-days-group.webp",
+          alt: "مشاركون في غوما، بينهم امرأة على دراجة يدوية وأشخاص بعكازات، يقفون مع لافتات الحملة.",
+          caption: "أشخاص من ذوي الإعاقة ومنظمات شريكة محلية",
+          frame: "wide",
+        },
+        {
+          src: "/images/activities/goma-16-days-together.webp",
+          alt: "المجموعة في غوما تبتسم معًا، وامرأة بثوب برتقالي جالسة على دراجة يدوية في الوسط.",
+          caption: "WEC-CONGO وشبكة الاتحاد الأوروبي للشباب والسلام والأمن",
+          frame: "wide",
+        },
+        {
+          src: "/images/activities/goma-16-days-banner.webp",
+          alt: "مشارك بسترة WEC-CONGO يقف أمام لافتة حملة 16 يومًا من النشاط في غوما.",
+          caption: "نساء من أجل فرص متساوية–الكونغو",
+          frame: "wide",
+        },
+      ],
+      video: {
+        src: "/videos/wec-16-days-goma.mp4",
+        title: "16 يومًا من النشاط في غوما، 3 كانون الأول/ديسمبر 2026",
+      },
+      quote: {
+        text: "لا سلام بلا إدماج. لا مساواة بلا حماية.",
+        attribution: "WEC-CONGO وشبكة الاتحاد الأوروبي للشباب والسلام والأمن · غوما، 3 كانون الأول/ديسمبر 2026",
+      },
+      documents: [],
     },
   ],
   focusTitle: "ما نعمل عليه",
@@ -2508,10 +2608,13 @@ export function fill(template: string, n: number) {
   return template.replaceAll("{n}", String(n));
 }
 
-/** Documented activities only, chronological — first event → last with a PDF. Date-TBC items sort last. */
+/** Activities with a file, photos, or a video, chronological. Date-TBC items sort last. */
 export function documentedActivities(c: Copy): Activity[] {
   return c.activities
-    .filter((event) => event.documents.length > 0)
+    .filter(
+      (event) =>
+        event.documents.length > 0 || (event.images?.length ?? 0) > 0 || Boolean(event.video),
+    )
     .slice()
     .sort((a, b) => {
       if (!a.dateISO && !b.dateISO) return 0;

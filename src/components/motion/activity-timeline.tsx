@@ -143,6 +143,7 @@ function Docs({
   announce: (message: string) => void;
   className?: string;
 }) {
+  if (event.documents.length === 0) return null;
   return (
     <div className={className}>
       {event.documents.map((doc) => (
@@ -629,13 +630,15 @@ export function ActivityTimeline({ c, lang, announce }: Props) {
                             {event.when}
                           </span>
                         </p>
-                        <p className="activity-chapter-docs-count">
-                          <FileText aria-hidden="true" className="size-3.5 shrink-0" />
-                          <span>
-                            {docCount}{" "}
-                            {docCount === 1 ? c.timelineDocument : c.timelineDocuments}
-                          </span>
-                        </p>
+                        {docCount > 0 ? (
+                          <p className="activity-chapter-docs-count">
+                            <FileText aria-hidden="true" className="size-3.5 shrink-0" />
+                            <span>
+                              {docCount}{" "}
+                              {docCount === 1 ? c.timelineDocument : c.timelineDocuments}
+                            </span>
+                          </p>
+                        ) : null}
                       </Chunk>
 
                       <Chunk index={1}>
